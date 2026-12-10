@@ -1,0 +1,349 @@
+{
+  "format": {
+    "source": "https://examenes.cervantes.es/sites/default/files/DELE_A2_v2020_Guia_de_examen.pdf",
+    "sourcesChecked": [
+      "https://examenes.cervantes.es/sites/default/files/DELE_A2_v2020_Guia_de_examen.pdf (guía oficial del modelo 2020; desde 2026 redirige a https://cervantes.org/es/examenes/dele)",
+      "https://ucm.es/data/cont/media/www/pag-93416/DELEEstructura2020.pdf (cuadro oficial del Instituto Cervantes con la duración de cada prueba)",
+      "https://global-exam.com/blog/es/dele-a2-estructura-del-examen-y-puntuacion/ (desglose de tareas y preguntas, fuente secundaria)",
+      "https://open-exam-prep.com/study-guides/dele-a2/exam-overview-scoring/scoring-system-pass-criteria (reglas de calificación, fuente secundaria)"
+    ],
+    "checkedOn": "2026-12-10",
+    "pruebas": [
+      {"name": "Comprensión de lectura", "minutes": 60, "tareas": 4, "notes": "25 preguntas de opción múltiple o de relacionar (5 + 8 + 6 + 6). 1 punto por acierto; los errores no restan. Vale 25 puntos."},
+      {"name": "Comprensión auditiva", "minutes": 40, "tareas": 4, "notes": "25 preguntas (6 + 6 + 6 + 7) sobre grabaciones que se oyen dos veces: mensajes, anuncios, conversaciones. Vale 25 puntos."},
+      {"name": "Expresión e interacción escritas", "minutes": 45, "tareas": 2, "notes": "Tarea 1: responder a un mensaje o correo (unas 60-70 palabras). Tarea 2: un texto a elegir entre dos opciones, sobre la vida personal o a partir de fotos o datos (unas 70-80 palabras). Vale 25 puntos."},
+      {"name": "Expresión e interacción orales", "minutes": 12, "tareas": 3, "notes": "12 minutos de examen más 12 minutos de preparación antes. Tarea 1: monólogo sobre un tema personal. Tarea 2: descripción de una fotografía. Tarea 3: conversación simulada con el examinador, relacionada con la foto. Vale 25 puntos."}
+    ],
+    "pass": "Apto o No apto. Total 100 puntos en dos grupos: Grupo 1 = Lectura + Expresión escrita (50 puntos); Grupo 2 = Comprensión auditiva + Expresión oral (50 puntos). Para ser Apto hay que sacar al menos 30 puntos en cada grupo (60 en total). Un grupo con menos de 30 suspende el examen aunque la suma llegue a 60.",
+    "notes": "Formato vigente desde febrero de 2020. Duración total: 2 h 49 min (60 + 40 + 45 + 12 minutos, más 12 de preparación oral). La prueba oral puede ser otro día, antes o después de las escritas. El DELE A2 o superior sirve para la nacionalidad española (los nacionales de países de habla hispana están exentos). La antigua web examenes.cervantes.es redirige ahora a cervantes.org, que todavía no publica la estructura por niveles: las cifras de tareas y preguntas son de la guía 2020 y de fuentes secundarias que coinciden; conviene revisarlas cuando el Cervantes publique su nueva web de exámenes."
+  },
+
+  "reading": [
+    {
+      "id": "r1",
+      "type": "anuncio",
+      "title": "Empadronamiento en el ayuntamiento",
+      "text": "AYUNTAMIENTO DE VILLANUEVA DEL RÍO\nOficina de Atención al Ciudadano\n\nEMPADRONAMIENTO\n\n¿Vives en Villanueva del Río? Tienes que estar empadronado. Es gratis.\n\nPara hacer el trámite necesitas:\n- Tu pasaporte o tarjeta de residencia (original).\n- El contrato de alquiler o las escrituras de la vivienda.\n- Si vives en casa de otra persona, una autorización firmada por ella y una copia de su DNI.\n\nLos niños menores de edad también se empadronan. Trae su pasaporte y el libro de familia o el certificado de nacimiento.\n\nHorario: de lunes a viernes, de 9:00 a 14:00. Los jueves, también de 16:00 a 18:30.\n\nEs necesario pedir cita previa por teléfono (900 000 111) o en la página web del ayuntamiento. No atendemos sin cita.\n\nEl certificado de empadronamiento se entrega el mismo día.",
+      "questions": [
+        {"q": "¿Cuánto cuesta empadronarse?", "options": ["Depende de la vivienda.", "No cuesta nada.", "Lo dice la página web."], "answer": 1},
+        {"q": "Si vives en el piso de un amigo, necesitas…", "options": ["una autorización de tu amigo y una copia de su DNI.", "el contrato de trabajo de tu amigo.", "ir a la oficina con tu amigo un jueves."], "answer": 0},
+        {"q": "¿Qué día se puede ir por la tarde?", "options": ["El lunes.", "El viernes.", "El jueves."], "answer": 2},
+        {"q": "¿Cuándo recibes el certificado?", "options": ["El mismo día.", "Una semana después.", "Por correo a casa."], "answer": 0}
+      ]
+    },
+    {
+      "id": "r2",
+      "type": "correo",
+      "title": "Un correo de una compañera de trabajo",
+      "text": "De: Lucía\nPara: Amina\nAsunto: Cambio de turno\n\nHola, Amina:\n\n¿Qué tal estás? Te escribo porque tengo un problema. El sábado que viene es el cumpleaños de mi madre y vamos a comer todos juntos en el pueblo. Pero ese día tengo turno de mañana en el supermercado, de 8 a 15 horas.\n\n¿Puedes cambiar el turno conmigo? Tú trabajas el sábado por la tarde, de 15 a 22. Yo hago tu turno el domingo por la mañana, así tú descansas el domingo.\n\nYa he hablado con Javier, el encargado, y dice que no hay problema si tú estás de acuerdo. Solo tienes que decírselo antes del jueves.\n\nMuchas gracias. Si no puedes, no pasa nada, de verdad.\n\nUn beso,\nLucía",
+      "questions": [
+        {"q": "¿Por qué escribe Lucía?", "options": ["Porque está enferma.", "Porque quiere cambiar el turno del sábado.", "Porque busca otro trabajo."], "answer": 1},
+        {"q": "¿Qué hace Lucía el sábado?", "options": ["Va a una comida familiar.", "Trabaja por la tarde.", "Viaja con Javier."], "answer": 0},
+        {"q": "Según el correo, el domingo Amina…", "options": ["trabaja por la mañana.", "trabaja por la tarde.", "no trabaja."], "answer": 2},
+        {"q": "¿Qué tiene que hacer Amina si acepta?", "options": ["Llamar a la madre de Lucía.", "Hablar con el encargado antes del jueves.", "Escribir a todos los compañeros."], "answer": 1}
+      ]
+    },
+    {
+      "id": "r3",
+      "type": "folleto",
+      "title": "Centro de salud: cómo pedir cita",
+      "text": "CENTRO DE SALUD SAN ANTONIO\n\n¿Cómo pido cita con mi médico de familia?\n\n1. Por internet, en la página web del servicio de salud de la comunidad o con la aplicación del móvil. Necesitas el número de tu tarjeta sanitaria.\n2. Por teléfono, de 8:00 a 20:00, de lunes a viernes.\n3. En el mostrador del centro de salud.\n\n¿Todavía no tienes tarjeta sanitaria? Ven al mostrador con tu pasaporte o NIE y el certificado de empadronamiento. Te damos un documento provisional y la tarjeta llega a tu casa en unas tres semanas.\n\nUrgencias: si es urgente y el centro está cerrado, ve al Punto de Atención Continuada (PAC) de la calle Mayor, abierto 24 horas. Si es muy grave, llama al 112.\n\nRecuerda: si no puedes ir a tu cita, anúlala. Otra persona la puede necesitar.",
+      "questions": [
+        {"q": "Para pedir cita por internet necesitas…", "options": ["el número de la tarjeta sanitaria.", "el certificado de empadronamiento.", "ir antes al mostrador."], "answer": 0},
+        {"q": "¿Qué documentos necesitas para pedir la tarjeta sanitaria?", "options": ["Solo el pasaporte.", "El pasaporte o NIE y el certificado de empadronamiento.", "El contrato de trabajo."], "answer": 1},
+        {"q": "Un domingo por la noche tienes fiebre muy alta. ¿Adónde vas?", "options": ["Al centro de salud San Antonio.", "Esperas al lunes y llamas por teléfono.", "Al PAC de la calle Mayor."], "answer": 2}
+      ]
+    },
+    {
+      "id": "r4",
+      "type": "anuncio",
+      "title": "Se alquila piso",
+      "text": "SE ALQUILA PISO EN EL CENTRO\n\nPiso de 70 metros cuadrados en la calle de las Flores, número 12, tercer piso, con ascensor.\n\nTiene dos dormitorios, un salón con balcón, cocina con lavadora y frigorífico, y un baño completo. No tiene garaje.\n\nEstá cerca de la estación de autobuses, de un colegio público y de un mercado.\n\nPrecio: 650 euros al mes. La comunidad y el agua están incluidas. La luz y el gas, no.\n\nPara entrar hay que pagar una fianza de un mes y el primer mes de alquiler. No se piden más meses.\n\nNo se aceptan animales.\n\nVisitas: de lunes a sábado por la tarde. Llamar o enviar un mensaje a Carmen al 600 111 222.",
+      "questions": [
+        {"q": "¿Cuántas habitaciones para dormir tiene el piso?", "options": ["Una.", "Dos.", "Tres."], "answer": 1},
+        {"q": "¿Qué gastos NO están en el precio?", "options": ["La luz y el gas.", "El agua.", "La comunidad."], "answer": 0},
+        {"q": "Para entrar en el piso hay que pagar…", "options": ["650 euros.", "1950 euros.", "1300 euros."], "answer": 2},
+        {"q": "¿Qué es verdad sobre el piso?", "options": ["Tiene plaza de garaje.", "Se puede vivir con un perro.", "Hay un colegio cerca."], "answer": 2}
+      ]
+    },
+    {
+      "id": "r5",
+      "type": "mensajes",
+      "title": "Mensajes en el grupo de padres",
+      "text": "Grupo: Padres 2.º B\n\nRosa (9:15): Hola a todos. ¿Alguien sabe a qué hora es la excursión del viernes?\n\nYusuf (9:20): Hola, Rosa. El autobús sale del colegio a las 8:30. Hay que llegar diez minutos antes.\n\nRosa (9:22): ¡Gracias! ¿Y la vuelta?\n\nYusuf (9:25): Vuelven a las 16:00. Los niños comen allí, pero tienen que llevar la comida de casa y agua.\n\nMarta (9:40): Una pregunta: ¿hay que pagar algo?\n\nYusuf (9:43): Sí, 8 euros. El dinero se da a la profesora en un sobre con el nombre del niño, antes del miércoles.\n\nMarta (9:45): Perfecto. ¿Y la autorización?\n\nRosa (9:50): La autorización vino en la mochila el lunes. Hay que firmarla y devolverla. Si no está firmada, el niño no puede ir.",
+      "questions": [
+        {"q": "¿A qué hora tienen que estar los niños en el colegio el viernes?", "options": ["A las 8:20.", "A las 8:30.", "A las 9:15."], "answer": 0},
+        {"q": "¿Qué tienen que llevar los niños?", "options": ["Solo agua, porque la comida está pagada.", "Comida y agua de casa.", "Dinero para comprar la comida."], "answer": 1},
+        {"q": "¿Cómo se paga la excursión?", "options": ["Por transferencia al colegio.", "En el autobús el viernes.", "Con un sobre que se da a la profesora."], "answer": 2},
+        {"q": "Si los padres no firman la autorización…", "options": ["el niño no va a la excursión.", "el niño paga más.", "la profesora llama a casa."], "answer": 0}
+      ]
+    },
+    {
+      "id": "r6",
+      "type": "noticia",
+      "title": "Nuevo autobús nocturno",
+      "text": "NUEVA LÍNEA DE AUTOBÚS POR LA NOCHE\n\nDesde el 1 de marzo, la ciudad tiene una nueva línea de autobús nocturno, la N3. Va desde la plaza de España hasta el hospital y el polígono industrial.\n\nEl autobús pasa cada 30 minutos, de las 23:00 a las 6:00. Funciona todos los días de la semana, también los festivos.\n\nMuchos trabajadores del hospital y de las fábricas del polígono terminan o empiezan su turno por la noche. Antes tenían que ir en taxi o en coche. «Ahora puedo ir a trabajar en autobús y ahorro mucho dinero», dice una enfermera.\n\nEl billete cuesta lo mismo que de día: 1,20 euros. Con la tarjeta de transporte, el viaje cuesta 0,80 euros. Los menores de 14 años no pagan.",
+      "questions": [
+        {"q": "¿Dónde termina la línea N3?", "options": ["En la plaza de España.", "En el polígono industrial.", "En la estación de tren."], "answer": 1},
+        {"q": "¿Cuándo funciona el autobús N3?", "options": ["Todas las noches, también los festivos.", "Solo de lunes a viernes.", "Solo los fines de semana."], "answer": 0},
+        {"q": "¿Por qué es útil esta línea?", "options": ["Porque es más rápida que el metro.", "Porque los taxis no van al hospital.", "Porque muchas personas trabajan de noche."], "answer": 2},
+        {"q": "Un viaje con la tarjeta de transporte cuesta…", "options": ["1,20 euros.", "0,80 euros.", "nada."], "answer": 1}
+      ]
+    },
+    {
+      "id": "r7",
+      "type": "anuncio",
+      "title": "Oferta de trabajo en un hotel",
+      "text": "HOTEL MIRAMAR BUSCA PERSONAL DE LIMPIEZA\n\nBuscamos dos personas para limpiar las habitaciones del hotel durante el verano, de junio a septiembre.\n\nOfrecemos:\n- Contrato de cuatro meses.\n- Jornada de 30 horas a la semana, de mañana.\n- Dos días libres a la semana.\n- Comida gratis en el hotel.\n\nPedimos:\n- Permiso de trabajo.\n- Experiencia de seis meses como mínimo en limpieza.\n- Nivel básico de español. Hablar inglés es una ventaja, pero no es obligatorio.\n\nSi te interesa, envía tu currículum con foto al correo del hotel antes del 15 de mayo. También puedes traerlo a la recepción del hotel, por las mañanas.",
+      "questions": [
+        {"q": "¿Cuánto tiempo dura el contrato?", "options": ["Seis meses.", "Cuatro meses.", "Todo el año."], "answer": 1},
+        {"q": "¿Qué necesitan los candidatos?", "options": ["Hablar inglés muy bien.", "Tener coche.", "Tener experiencia en limpieza."], "answer": 2},
+        {"q": "¿Qué ofrece el hotel a los trabajadores?", "options": ["Comer gratis.", "Una habitación para dormir.", "Trabajar por la tarde."], "answer": 0},
+        {"q": "¿Cómo puedes enviar el currículum?", "options": ["Solo por correo electrónico.", "Por correo electrónico o en la recepción.", "Por teléfono."], "answer": 1}
+      ]
+    },
+    {
+      "id": "r8",
+      "type": "correo",
+      "title": "Un correo del colegio",
+      "text": "De: Secretaría del Colegio Público Los Almendros\nPara: Familias de Educación Infantil\nAsunto: Reunión y horario de diciembre\n\nEstimadas familias:\n\nEl martes 12 de diciembre, a las 17:00, hay una reunión con la tutora en la clase de sus hijos. Vamos a hablar de las notas del primer trimestre y de la fiesta de Navidad. Les pedimos venir sin niños, si es posible.\n\nLa fiesta de Navidad es el viernes 22. Ese día las clases terminan a las 13:00, no a las 14:00. El comedor está cerrado ese día.\n\nLas vacaciones empiezan el sábado 23 de diciembre. Las clases empiezan otra vez el lunes 8 de enero.\n\nSi tienen alguna pregunta, pueden llamar a la secretaría de 9:00 a 11:00.\n\nUn saludo,\nLa dirección",
+      "questions": [
+        {"q": "¿De qué van a hablar en la reunión?", "options": ["De las notas y de la fiesta.", "Del comedor y del autobús.", "De las vacaciones de verano."], "answer": 0},
+        {"q": "El viernes 22, los niños salen del colegio…", "options": ["a las 14:00.", "a las 17:00.", "a las 13:00."], "answer": 2},
+        {"q": "¿Qué pasa el viernes 22 con el comedor?", "options": ["Hay comida especial.", "No hay comedor.", "Es gratis."], "answer": 1},
+        {"q": "¿Cuándo vuelven los niños al colegio?", "options": ["El 23 de diciembre.", "El 2 de enero.", "El 8 de enero."], "answer": 2}
+      ]
+    },
+    {
+      "id": "r9",
+      "type": "folleto",
+      "title": "Fiestas del barrio",
+      "text": "FIESTAS DEL BARRIO DE SAN JUAN\n21, 22 y 23 de junio\n\nViernes 21\n19:00 Pregón en la plaza, con la alcaldesa.\n21:00 Cena popular. Cada vecino trae su comida y la asociación pone la bebida.\n\nSábado 22\n11:00 Juegos para niños en el parque. Gratis.\n18:00 Campeonato de fútbol. Para jugar, hay que apuntarse antes del miércoles en el centro cívico.\n23:00 Concierto de música en la plaza.\n\nDomingo 23\n12:00 Comida de paella para todos. El tique cuesta 5 euros y se compra en el centro cívico.\n24:00 Hoguera de San Juan en la playa.\n\nSi llueve, las actividades del parque se hacen en el polideportivo.",
+      "questions": [
+        {"q": "En la cena popular del viernes…", "options": ["la comida es gratis para todos.", "cada persona lleva su comida.", "hay que comprar un tique."], "answer": 1},
+        {"q": "¿Qué hay que hacer para jugar al fútbol?", "options": ["Apuntarse en el centro cívico antes del miércoles.", "Pagar 5 euros.", "Ir al parque a las 11:00."], "answer": 0},
+        {"q": "Si llueve el sábado, los juegos de los niños son…", "options": ["en la plaza.", "en la playa.", "en el polideportivo."], "answer": 2}
+      ]
+    },
+    {
+      "id": "r10",
+      "type": "noticia",
+      "title": "Clases de español gratis para adultos",
+      "text": "CLASES DE ESPAÑOL GRATIS EN LA BIBLIOTECA\n\nLa biblioteca municipal empieza en octubre un curso de español para personas adultas de otros países. El curso es gratis y lo organiza el ayuntamiento con una asociación de vecinos.\n\nHay dos grupos: un grupo de nivel inicial, para personas que no hablan español, y un grupo de nivel A2, para preparar el examen DELE. Las clases son los lunes y los miércoles. El nivel inicial es por la mañana, de 10:00 a 12:00. El grupo A2 es por la tarde, de 18:00 a 20:00, porque muchos alumnos trabajan.\n\nEn cada grupo hay 15 plazas. Para apuntarse hay que hacer una pequeña prueba de nivel en la biblioteca. Las personas con niños pequeños pueden dejarlos en una sala con una monitora durante la clase.",
+      "questions": [
+        {"q": "¿Quién organiza el curso?", "options": ["El ayuntamiento y una asociación de vecinos.", "Un colegio de idiomas privado.", "El Instituto Cervantes."], "answer": 0},
+        {"q": "¿Por qué el grupo A2 tiene clase por la tarde?", "options": ["Porque la biblioteca cierra por la mañana.", "Porque muchos alumnos trabajan.", "Porque la profesora trabaja por la mañana."], "answer": 1},
+        {"q": "¿Qué hay que hacer para entrar en un grupo?", "options": ["Tener el DELE A2.", "Pagar una matrícula.", "Hacer una prueba de nivel."], "answer": 2},
+        {"q": "¿Qué pasa con los hijos pequeños de los alumnos?", "options": ["No pueden entrar en la biblioteca.", "Se quedan con una monitora.", "Están en la clase con sus padres."], "answer": 1}
+      ]
+    },
+    {
+      "id": "r11",
+      "type": "anuncio",
+      "title": "Aviso en el portal del edificio",
+      "text": "AVISO A LOS VECINOS\n\nEl próximo lunes, 14 de noviembre, van a reparar el ascensor. No va a funcionar de 8:00 a 18:00.\n\nLas personas mayores o con problemas para subir las escaleras pueden hablar con el presidente de la comunidad, el vecino del 2.º A. Él puede ayudar a organizar la compra o subir paquetes.\n\nTambién recordamos que:\n- La basura se baja después de las 20:00 y se tira en los contenedores de la calle, no en el portal.\n- Las bicicletas no se pueden dejar en la escalera. Hay un cuarto para bicicletas en el sótano. La llave se pide al presidente.\n\nLa próxima reunión de vecinos es el jueves 24, a las 19:30, en el portal.\n\nMuchas gracias.\nLa comunidad de propietarios",
+      "questions": [
+        {"q": "¿Qué pasa el lunes 14?", "options": ["Hay una reunión de vecinos.", "El ascensor no funciona durante el día.", "Cambian los contenedores de basura."], "answer": 1},
+        {"q": "¿Dónde hay que dejar las bicicletas?", "options": ["En el sótano.", "En la escalera.", "En el portal."], "answer": 0},
+        {"q": "¿Qué hay que hacer con la basura?", "options": ["Dejarla en el portal por la noche.", "Dársela al presidente.", "Bajarla después de las 20:00 a los contenedores."], "answer": 2}
+      ]
+    },
+    {
+      "id": "r12",
+      "type": "correo",
+      "title": "Un correo de una amiga",
+      "text": "De: Sofía\nPara: Nadia\nAsunto: ¡Ya tengo la nacionalidad!\n\nQuerida Nadia:\n\n¡Tengo una noticia muy buena! Ayer recibí la resolución: ya tengo la nacionalidad española. Ha sido un proceso largo. Hace dos años aprobé el DELE A2 y el examen CCSE, y después pedí la nacionalidad. Esperé casi un año y medio.\n\nAhora tengo que hacer la jura en el Registro Civil. Me han dado cita para el 15 de enero. Después ya puedo pedir el DNI y el pasaporte españoles.\n\nQuiero celebrarlo con mis amigos. El sábado 20 de enero voy a hacer una comida en mi casa, a las dos. ¿Puedes venir? Si quieres, trae a tus hijos: también vienen los míos y otros niños.\n\nY tú, ¿cuándo haces el examen? Si necesitas mis libros para estudiar, te los dejo.\n\nUn abrazo,\nSofía",
+      "questions": [
+        {"q": "¿Cuánto tiempo esperó Sofía la respuesta?", "options": ["Dos años.", "Casi año y medio.", "Un mes."], "answer": 1},
+        {"q": "¿Qué tiene que hacer Sofía el 15 de enero?", "options": ["La jura en el Registro Civil.", "El examen CCSE.", "Una comida con amigos."], "answer": 0},
+        {"q": "¿Qué ofrece Sofía a Nadia?", "options": ["Ayudarla a pedir el pasaporte.", "Ir con ella al examen.", "Dejarle sus libros."], "answer": 2},
+        {"q": "Para la comida del sábado, Sofía dice que Nadia…", "options": ["tiene que venir sin niños.", "puede venir con sus hijos.", "tiene que traer comida."], "answer": 1}
+      ]
+    }
+  ],
+
+  "writing": [
+    {
+      "id": "w1",
+      "task": "Usted ha recibido este mensaje de su amigo Daniel: «¡Hola! Me han dicho que te has cambiado de casa. ¿Cómo es tu nuevo piso? ¿Te gusta el barrio? Cuéntame». Escriba un correo a Daniel.",
+      "words": [60, 70],
+      "points": ["saludar", "decir cuándo se cambió de casa y por qué", "describir el piso", "hablar del barrio (tiendas, transporte, vecinos)", "invitar a Daniel a visitarle", "despedirse"],
+      "model": "Hola, Daniel:\n\n¡Sí, me cambié de casa hace dos semanas! El piso antiguo era muy pequeño para nosotros. El nuevo tiene tres habitaciones, una cocina grande y un balcón con mucho sol. El barrio me gusta mucho: hay un mercado, un parque y la parada del autobús está al lado. Los vecinos son muy simpáticos. ¿Por qué no vienes a cenar el sábado?\n\nUn abrazo,\nKarim"
+    },
+    {
+      "id": "w2",
+      "task": "Usted no puede ir mañana a su trabajo porque su hijo está enfermo. Escriba un correo a su jefa, la señora Ruiz.",
+      "words": [60, 70],
+      "points": ["saludar de forma formal", "explicar por qué no puede ir", "decir qué va a hacer (médico, cuidar al niño)", "proponer una solución (cambiar el día, otro compañero)", "despedirse de forma formal"],
+      "model": "Estimada señora Ruiz:\n\nLe escribo porque mañana no puedo ir a trabajar. Mi hijo tiene fiebre y no puede ir al colegio. Por la mañana tengo cita con el médico y después tengo que cuidarlo en casa. Puedo trabajar el sábado para recuperar las horas. También he hablado con mi compañero Pedro y él puede hacer mi turno.\n\nMuchas gracias y perdone las molestias.\n\nUn saludo,\nAna Popescu"
+    },
+    {
+      "id": "w3",
+      "task": "Escriba un texto para un blog de estudiantes de español sobre su primer día en España.",
+      "words": [70, 80],
+      "points": ["cuándo llegó y a qué ciudad", "con quién llegó", "qué hizo ese día", "qué le sorprendió", "cómo se sintió"],
+      "model": "Llegué a España el 3 de septiembre de 2019, a Valencia. Vine solo, pero mi primo me esperaba en el aeropuerto. Primero fuimos a su casa y dejé la maleta. Por la tarde dimos un paseo por el centro y comimos una paella. Me sorprendió mucho el horario: ¡cenamos a las diez de la noche! Aquella noche estaba cansado y un poco triste porque pensaba en mi familia, pero también estaba muy contento."
+    },
+    {
+      "id": "w4",
+      "task": "Ha recibido este mensaje de su vecina Elena: «Hola, el sábado hacemos una fiesta en casa por el cumpleaños de mi hija. ¿Venís tú y tu familia?». Responda a Elena.",
+      "words": [60, 70],
+      "points": ["dar las gracias por la invitación", "aceptar o decir que no puede y explicar por qué", "preguntar la hora y qué puede llevar", "decir quién va a ir", "despedirse"],
+      "model": "¡Hola, Elena!\n\nMuchas gracias por la invitación. Sí, vamos a ir los cuatro: mi marido, mis dos hijos y yo. Mis niños están muy contentos porque les gusta mucho jugar con tu hija. ¿A qué hora empieza la fiesta? ¿Puedo llevar algo? Si quieres, preparo un pastel de chocolate. ¿Qué le gusta a tu hija? Queremos comprarle un regalo.\n\nUn beso,\nFátima"
+    },
+    {
+      "id": "w5",
+      "task": "Escriba un texto sobre su trabajo actual o sobre un trabajo que tuvo antes.",
+      "words": [70, 80],
+      "points": ["qué trabajo es o era", "dónde y desde cuándo", "el horario", "qué hace o hacía un día normal", "qué le gusta y qué no le gusta"],
+      "model": "Trabajo como cocinero en un restaurante del centro desde hace tres años. Trabajo de martes a sábado, de doce a cuatro y de ocho a doce de la noche. Por la mañana compro la verdura y el pescado y preparo las salsas. Luego cocino para los clientes. Me gusta mucho mi trabajo porque aprendo recetas españolas y mis compañeros son simpáticos. Lo que no me gusta es el horario, porque veo poco a mis hijos."
+    },
+    {
+      "id": "w6",
+      "task": "Usted ha comprado una lavadora por internet y ha llegado rota. Escriba un correo a la tienda.",
+      "words": [60, 70],
+      "points": ["saludar de forma formal", "decir qué compró y cuándo", "explicar el problema", "decir qué quiere (cambio o devolución del dinero)", "dar sus datos de contacto", "despedirse"],
+      "model": "Buenos días:\n\nEl 5 de marzo compré una lavadora en su página web. Llegó ayer, pero la puerta está rota y no se cierra. Por eso no puedo usarla. Quiero cambiarla por otra nueva lo antes posible. Si no es posible, quiero la devolución del dinero. Mi número de pedido es el 45123. Mi teléfono es el 600 000 000.\n\nUn saludo,\nIgor Petrenko"
+    },
+    {
+      "id": "w7",
+      "task": "Escriba un texto sobre una fiesta o celebración importante en su país. Compárela con una fiesta de España.",
+      "words": [70, 80],
+      "points": ["qué fiesta es y cuándo se celebra", "qué hace la gente", "qué se come", "con quién la celebra usted", "una fiesta española parecida o diferente"],
+      "model": "En mi país, Marruecos, la fiesta más importante es el Aid al Adha. Toda la familia se reúne en casa de los abuelos. Nos levantamos temprano, nos ponemos ropa nueva y visitamos a los vecinos. Comemos mucha carne y dulces. En España celebramos la Navidad con nuestros amigos españoles. Es diferente, pero también es una fiesta familiar, con comidas largas y regalos para los niños. Me gustan las dos fiestas."
+    },
+    {
+      "id": "w8",
+      "task": "Un amigo de su país quiere venir a vivir a su ciudad en España. Le pide consejos. Escríbale un correo.",
+      "words": [60, 70],
+      "points": ["saludar", "decir que le parece buena idea o no", "dar consejos sobre la casa y el trabajo", "explicar un trámite importante (empadronarse, tarjeta sanitaria)", "ofrecer ayuda", "despedirse"],
+      "model": "Hola, Mamadou:\n\n¡Qué bien que quieras venir! Primero, busca una habitación: aquí los pisos son caros. Al llegar, tienes que empadronarte en el ayuntamiento y después pedir la tarjeta sanitaria en el centro de salud. Para buscar trabajo, ve a la oficina de empleo y aprende español: es muy importante. Puedes dormir en mi casa la primera semana.\n\nUn abrazo,\nOusmane"
+    }
+  ],
+
+  "speaking": [
+    {
+      "id": "s1",
+      "type": "monologo",
+      "prompt": "Hable de su familia.",
+      "prepMinutes": 2,
+      "speakMinutes": 2,
+      "guide": ["¿Cuántas personas hay en su familia?", "¿Dónde viven?", "¿Cómo son? (físico y carácter)", "¿Qué hacen juntos los fines de semana?", "¿Con quién tiene más relación? ¿Por qué?"],
+      "usefulPhrases": ["Mi familia es grande / pequeña.", "Tengo dos hermanos y una hermana.", "Mis padres viven en…", "Mi hija es alta, tiene el pelo largo y es muy divertida.", "Los domingos comemos juntos.", "Me llevo muy bien con…"]
+    },
+    {
+      "id": "s2",
+      "type": "monologo",
+      "prompt": "Hable de su barrio en España.",
+      "prepMinutes": 2,
+      "speakMinutes": 2,
+      "guide": ["¿Cómo se llama y dónde está?", "¿Qué hay en el barrio? (tiendas, parques, transporte)", "¿Cómo son los vecinos?", "¿Qué le gusta y qué no le gusta?", "¿Es diferente de su barrio en su país?"],
+      "usefulPhrases": ["Vivo en el barrio de…", "Está cerca de / lejos de…", "Hay un mercado, una farmacia y un parque.", "Lo que más me gusta es…", "No me gusta el ruido de…", "En mi país, mi barrio era más…"]
+    },
+    {
+      "id": "s3",
+      "type": "monologo",
+      "prompt": "Hable de su trabajo o de sus estudios.",
+      "prepMinutes": 2,
+      "speakMinutes": 2,
+      "guide": ["¿Qué hace?", "¿Dónde trabaja o estudia?", "¿Cuál es su horario?", "¿Cómo va al trabajo?", "¿Qué trabajo quiere tener en el futuro?"],
+      "usefulPhrases": ["Trabajo de / como…", "Trabajo en una empresa de…", "Empiezo a las ocho y termino a las cuatro.", "Voy en autobús / andando.", "En el futuro me gustaría…", "Lo mejor de mi trabajo es…"]
+    },
+    {
+      "id": "s4",
+      "type": "monologo",
+      "prompt": "Hable de un día normal en su vida.",
+      "prepMinutes": 2,
+      "speakMinutes": 2,
+      "guide": ["¿A qué hora se levanta?", "¿Qué hace por la mañana?", "¿Dónde y cuándo come?", "¿Qué hace por la tarde?", "¿Qué hace los fines de semana? ¿Es diferente?"],
+      "usefulPhrases": ["Me levanto a las siete.", "Primero desayuno y después llevo a los niños al colegio.", "Normalmente como a las dos.", "Por la tarde voy a clase de español.", "Los sábados descanso / voy al parque.", "Me acuesto a las once."]
+    },
+    {
+      "id": "s5",
+      "type": "descripcion",
+      "prompt": "Imagine una foto: una familia en la consulta de un médico. Una madre está sentada con un niño pequeño en las piernas; el médico habla con ellos. Describa la foto.",
+      "prepMinutes": 2,
+      "speakMinutes": 2,
+      "guide": ["¿Quiénes son las personas? ¿Cómo son?", "¿Dónde están? ¿Qué hay en la habitación?", "¿Qué hacen?", "¿Qué le pasa al niño, en su opinión?", "¿Cómo se sienten?"],
+      "usefulPhrases": ["En la foto hay…", "A la izquierda / a la derecha…", "Creo que están en un centro de salud.", "El médico está hablando con la madre.", "Me parece que el niño está enfermo / tiene fiebre.", "La madre parece preocupada."]
+    },
+    {
+      "id": "s6",
+      "type": "descripcion",
+      "prompt": "Imagine una foto: un mercado al aire libre en una plaza. Hay puestos de fruta y verdura y mucha gente comprando. Describa la foto.",
+      "prepMinutes": 2,
+      "speakMinutes": 2,
+      "guide": ["¿Dónde están?", "¿Qué hay en los puestos?", "¿Qué hacen las personas?", "¿Qué tiempo hace? ¿Qué estación es?", "¿Va usted a un mercado así? ¿Qué compra?"],
+      "usefulPhrases": ["Es un mercado en una plaza.", "Hay naranjas, tomates, lechugas…", "Una señora está pagando.", "El vendedor está pesando la fruta.", "Hace sol, creo que es primavera.", "Yo voy al mercado los sábados."]
+    },
+    {
+      "id": "s7",
+      "type": "descripcion",
+      "prompt": "Imagine una foto: unos amigos celebran un cumpleaños en un parque. Hay una tarta, globos y niños jugando. Describa la foto.",
+      "prepMinutes": 2,
+      "speakMinutes": 2,
+      "guide": ["¿Quiénes están en la foto?", "¿Qué celebran?", "¿Qué comen y beben?", "¿Qué hacen los niños?", "¿Cómo celebra usted los cumpleaños?"],
+      "usefulPhrases": ["Están celebrando un cumpleaños.", "En el centro hay una mesa con una tarta.", "Los niños están jugando con una pelota.", "Todos parecen muy contentos.", "En mi familia, los cumpleaños…", "Normalmente hacemos una comida en casa."]
+    },
+    {
+      "id": "s8",
+      "type": "dialogo",
+      "prompt": "Usted está en el mostrador del centro de salud y quiere pedir cita con el médico de familia. El examinador es el recepcionista.",
+      "prepMinutes": 2,
+      "speakMinutes": 3,
+      "guide": ["Saludar y explicar qué quiere.", "Dar su nombre y su número de tarjeta sanitaria.", "Explicar qué le pasa.", "Elegir un día y una hora.", "Dar las gracias y despedirse."],
+      "usefulPhrases": ["Buenos días, quería pedir cita con mi médico.", "Aquí tiene mi tarjeta sanitaria.", "Me duele la garganta desde hace tres días.", "¿Tiene algo para mañana por la tarde?", "¿A qué hora, perdone?", "Muchas gracias, hasta luego."]
+    },
+    {
+      "id": "s9",
+      "type": "dialogo",
+      "prompt": "Usted llama por teléfono por un anuncio de un piso en alquiler. El examinador es el propietario.",
+      "prepMinutes": 2,
+      "speakMinutes": 3,
+      "guide": ["Saludar y decir por qué llama.", "Preguntar cómo es el piso y dónde está.", "Preguntar el precio y qué gastos incluye.", "Preguntar si hay que pagar fianza.", "Quedar para verlo."],
+      "usefulPhrases": ["Hola, llamo por el anuncio del piso.", "¿Cuántas habitaciones tiene?", "¿Cuánto cuesta al mes?", "¿El agua y la luz están incluidas?", "¿Cuántos meses de fianza hay que pagar?", "¿Puedo verlo el jueves por la tarde?"]
+    },
+    {
+      "id": "s10",
+      "type": "dialogo",
+      "prompt": "Usted está en una tienda de ropa y quiere cambiar unos pantalones porque le quedan pequeños. El examinador es el dependiente.",
+      "prepMinutes": 2,
+      "speakMinutes": 3,
+      "guide": ["Saludar y explicar el problema.", "Decir cuándo los compró y enseñar el tique.", "Pedir otra talla o otro color.", "Si no hay, pedir la devolución del dinero.", "Despedirse."],
+      "usefulPhrases": ["Hola, compré estos pantalones el lunes.", "Me quedan pequeños.", "Aquí tiene el tique.", "¿Los tiene en una talla más grande?", "¿Me puede devolver el dinero?", "Vale, muchas gracias."]
+    }
+  ],
+
+  "pronunciation": [
+    "Buenos días, tengo cita a las diez.",
+    "Quería pedir cita con el médico de familia.",
+    "Me duele la cabeza desde ayer.",
+    "Soy alérgico a la penicilina.",
+    "¿Dónde está la farmacia de guardia?",
+    "Vengo a empadronarme.",
+    "Aquí tiene mi pasaporte y el contrato de alquiler.",
+    "¿Me puede dar un certificado de empadronamiento?",
+    "Quiero abrir una cuenta en este banco.",
+    "¿Cuánto cuesta una transferencia?",
+    "He perdido mi tarjeta y quiero anularla.",
+    "Trabajo de lunes a viernes, por la mañana.",
+    "¿A qué hora empieza mi turno?",
+    "Mañana no puedo venir porque mi hijo está enfermo.",
+    "Tengo experiencia en la construcción.",
+    "Vivo en un piso pequeño con mi familia.",
+    "La calefacción no funciona desde el lunes.",
+    "¿Los gastos de comunidad están incluidos?",
+    "Mis hijos van a un colegio público.",
+    "¿A qué hora es la reunión con la tutora?",
+    "Mi hija tiene ocho años y está en tercero.",
+    "¿Este autobús va al hospital?",
+    "Un billete de ida y vuelta, por favor.",
+    "¿Me cobra, por favor?",
+    "¿Tiene esta camiseta en una talla más grande?",
+    "Mi marido trabaja en un restaurante.",
+    "Llevo cinco años viviendo en España.",
+    "Me gustan mucho las fiestas de mi pueblo.",
+    "¿Puede repetirlo más despacio, por favor?",
+    "Perdone, no entiendo esta palabra."
+  ]
+}

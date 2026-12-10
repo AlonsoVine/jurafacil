@@ -1,0 +1,15 @@
+Manual_CCSE_2027.pdf
+  Manual de preparación de la prueba CCSE 2027, Instituto Cervantes (NIPO 110-26-073-2, PDF creado 25-11-2026, 104 págs.)
+  URL: https://cervantes.org/sites/public/produccion/files/2026-12/Manual_CCSE_2027.pdf
+  Enlazado desde: https://cervantes.org/es/examenes/ccse ("sus contenidos y preguntas serán las que se incluyan en todas las pruebas a partir de enero de 2027")
+  Descargado: 2026-12-10
+  sha256: 1490c98dae8f4268ff2a6f697e75163b557be83ad0a78aec7132607fde88b1ab
+  Nota: la URL del manual 2026 (examenes.cervantes.es/sites/default/files/manual-ccse-2026-def.pdf) ya redirige a cervantes.org/es/examenes/dele (HTML), el sitio examenes.cervantes.es se ha migrado a cervantes.org.
+  Texto: manual-ccse-2027.txt (pdftotext), manual-ccse-2027.layout.txt (pdftotext -layout)
+
+especificaciones_prueba_ccse_2017_copia-uimp.pdf
+  "Especificaciones prueba CCSE 2017", © Instituto Cervantes. Formato del examen (25 preguntas, 45 min, 15 para APTO, reparto 10/3/2/3/7).
+  URL: https://www.uimp.es/images/extranjeros/especificaciones_prueba_ccse_2017.pdf (copia en centro examinador UIMP; el original
+       https://agenda.cervantes.es/sites/default/files/especificaciones_prueba_ccse.pdf no respondió el 2026-12-10)
+  Descargado: 2026-12-10
+  sha256: de08df89fc1c5cd6b1c05b0f95a0334a82b24711d2ee064c01a1d107d403f14a

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alonsovine.github.io/jurafacil/sitemap.xml

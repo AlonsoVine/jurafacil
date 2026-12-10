@@ -1,0 +1,3297 @@
+{
+ "source": {
+  "title": "Manual de preparación de la prueba de conocimientos constitucionales y socioculturales de España (CCSE) 2027",
+  "publisher": "Instituto Cervantes",
+  "url": "https://cervantes.org/sites/public/produccion/files/2026-12/Manual_CCSE_2027.pdf",
+  "edition": "2027",
+  "retrieved": "2026-12-10"
+ },
+ "tareas": [
+  {
+   "id": 1,
+   "name": "Gobierno, legislación y participación ciudadana"
+  },
+  {
+   "id": 2,
+   "name": "Derechos y deberes fundamentales"
+  },
+  {
+   "id": 3,
+   "name": "Organización territorial de España. Geografía física y política"
+  },
+  {
+   "id": 4,
+   "name": "Cultura e historia de España"
+  },
+  {
+   "id": 5,
+   "name": "Sociedad española"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1001",
+   "tarea": 1,
+   "q": "España es…",
+   "options": [
+    "una monarquía parlamentaria.",
+    "una república federal.",
+    "una monarquía federal."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1002",
+   "tarea": 1,
+   "q": "La ley fundamental de España se llama…",
+   "options": [
+    "Constitución.",
+    "Ley básica.",
+    "Ordenamiento esencial."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1003",
+   "tarea": 1,
+   "q": "Según la Constitución española, la soberanía nacional reside en…",
+   "options": [
+    "el pueblo español.",
+    "el Gobierno del Estado.",
+    "el Congreso de los Diputados."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1004",
+   "tarea": 1,
+   "q": "El Instituto de las Mujeres es…",
+   "options": [
+    "una institución europea.",
+    "un organismo español.",
+    "una ONG."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1005",
+   "tarea": 1,
+   "q": "¿Cuándo puedo hacer los trámites en la sede electrónica?",
+   "options": [
+    "En cualquier horario.",
+    "Únicamente por la mañana.",
+    "De lunes a viernes."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1006",
+   "tarea": 1,
+   "q": "El castellano o español es lengua oficial…",
+   "options": [
+    "en toda España.",
+    "solo donde no hay otras lenguas.",
+    "en toda la península ibérica."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1007",
+   "tarea": 1,
+   "q": "¿Cuál de estas fuerzas de seguridad es de ámbito autonómico?",
+   "options": [
+    "Policía local.",
+    "Guardia Civil.",
+    "Policía Foral de Navarra."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1008",
+   "tarea": 1,
+   "q": "¿Qué fuerza de seguridad está en toda España?",
+   "options": [
+    "La Policía Foral de Navarra.",
+    "El Cuerpo Nacional de Policía.",
+    "Los Mossos d’Esquadra."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1009",
+   "tarea": 1,
+   "q": "En la Constitución se establece la separación de poderes: el poder ejecutivo, el legislativo y el…",
+   "options": [
+    "judicial.",
+    "informativo.",
+    "político."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1010",
+   "tarea": 1,
+   "q": "La bandera de España debe utilizarse…",
+   "options": [
+    "solo los días de fiesta oficial.",
+    "en todos los edificios públicos.",
+    "solo en actos del Gobierno español."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1011",
+   "tarea": 1,
+   "q": "¿Quién es el jefe del Estado en España?",
+   "options": [
+    "El presidente del Gobierno.",
+    "El rey.",
+    "El ministro de Economía."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1012",
+   "tarea": 1,
+   "q": "La gestión de la sanidad es competencia…",
+   "options": [
+    "del Estado.",
+    "de las comunidades autónomas.",
+    "de los ayuntamientos."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1013",
+   "tarea": 1,
+   "q": "¿Quién fue el primer presidente del Gobierno de España en democracia?",
+   "options": [
+    "Mariano Rajoy.",
+    "Adolfo Suárez.",
+    "José Luis Rodríguez Zapatero."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1014",
+   "tarea": 1,
+   "q": "¿Cuál de estos organismos se encarga de interpretar la Constitución?",
+   "options": [
+    "El Poder Constitucional.",
+    "El Tribunal Constitucional.",
+    "El Consejo General del Poder Judicial."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1015",
+   "tarea": 1,
+   "q": "¿Quién modera el funcionamiento de las instituciones españolas?",
+   "options": [
+    "El presidente del Gobierno.",
+    "El rey.",
+    "El director de la Real Academia Española."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1016",
+   "tarea": 1,
+   "q": "¿Cómo se llama la cámara de representación territorial en España?",
+   "options": [
+    "Senado.",
+    "Diputación permanente.",
+    "Congreso de los Diputados."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1017",
+   "tarea": 1,
+   "q": "¿Qué se necesita para hacer trámites por internet con la Administración?",
+   "options": [
+    "Un pasaporte válido.",
+    "Una firma electrónica.",
+    "Una firma en papel."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1018",
+   "tarea": 1,
+   "q": "¿Cómo se aprobó la Constitución?",
+   "options": [
+    "Por imposición legal.",
+    "Por referéndum.",
+    "Por el Tribunal Constitucional."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1019",
+   "tarea": 1,
+   "q": "¿Cómo se llama la ley más importante de cada comunidad autónoma?",
+   "options": [
+    "Estatuto de Autonomía.",
+    "Normativa autonómica.",
+    "Ley de la comunidad."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1020",
+   "tarea": 1,
+   "q": "Las instalaciones culturales y deportivas públicas son competencia del…",
+   "options": [
+    "Ayuntamiento.",
+    "Ministerio de Educación, Formación Profesional y Deportes.",
+    "Ministerio de Igualdad."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1021",
+   "tarea": 1,
+   "q": "¿Quién dirige la administración militar de España?",
+   "options": [
+    "Los ayuntamientos.",
+    "El Gobierno.",
+    "Las Cortes Generales."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1022",
+   "tarea": 1,
+   "q": "¿Qué hay en las Islas Baleares, en vez de diputaciones?",
+   "options": [
+    "Cabildos.",
+    "Consejos insulares.",
+    "Centros de diputados."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1023",
+   "tarea": 1,
+   "q": "¿Qué ciudad tiene más habitantes?",
+   "options": [
+    "Sevilla.",
+    "Barcelona.",
+    "Zaragoza."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1024",
+   "tarea": 1,
+   "q": "Las Cortes Generales representan…",
+   "options": [
+    "al pueblo español.",
+    "a los partidos políticos.",
+    "a los ministros."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1025",
+   "tarea": 1,
+   "q": "El Congreso de los Diputados y el Senado constituyen el poder…",
+   "options": [
+    "ejecutivo.",
+    "legislativo.",
+    "judicial."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1026",
+   "tarea": 1,
+   "q": "¿Cómo pueden los ciudadanos proponer nuevas leyes al Congreso?",
+   "options": [
+    "Con el apoyo de 500 000 ciudadanos.",
+    "Solicitándolo al rey.",
+    "Creando una asociación."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1027",
+   "tarea": 1,
+   "q": "¿Cuántas comunidades autónomas hay en España?",
+   "options": [
+    "8.",
+    "17.",
+    "25."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1028",
+   "tarea": 1,
+   "q": "Los colores de la bandera española son…",
+   "options": [
+    "blanco y rojo.",
+    "rojo y amarillo.",
+    "amarillo y blanco."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1029",
+   "tarea": 1,
+   "q": "¿Dónde está la sede del Gobierno de España?",
+   "options": [
+    "En Madrid.",
+    "En Barcelona.",
+    "En Sevilla."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1030",
+   "tarea": 1,
+   "q": "La bandera azul con 12 estrellas amarillas en círculo es la bandera …",
+   "options": [
+    "de la Unión Europea.",
+    "del Parlamento Europeo.",
+    "de la Comisión de Europa."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1031",
+   "tarea": 1,
+   "q": "En las elecciones municiales se vota a…",
+   "options": [
+    "alcaldes y concejales",
+    "ministros y ministras.",
+    "diputados y senadores."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1032",
+   "tarea": 1,
+   "q": "¿Qué lengua es oficial en el País Vasco?",
+   "options": [
+    "El bable.",
+    "El aragonés.",
+    "El euskera."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1033",
+   "tarea": 1,
+   "q": "Todos los españoles tienen el deber de conocer la lengua…",
+   "options": [
+    "autonómica del Estado.",
+    "oficial del Estado.",
+    "local del Estado."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1034",
+   "tarea": 1,
+   "q": "El aranés es una lengua cooficial que se habla en …",
+   "options": [
+    "Cataluña.",
+    "La Rioja.",
+    "Aragón."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1035",
+   "tarea": 1,
+   "q": "Las instituciones de una comunidad autónoma son: el consejo de gobierno, el presidente y…",
+   "options": [
+    "el ayuntamiento.",
+    "la asamblea legislativa.",
+    "la delegación de gobierno."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1036",
+   "tarea": 1,
+   "q": "¿Cuál de estas opciones es una lengua cooficial en alguna comunidad autónoma?",
+   "options": [
+    "El gallego.",
+    "El aragonés.",
+    "El murciano."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1037",
+   "tarea": 1,
+   "q": "¿Qué institución tiene como fin la promoción de la enseñanza de la lengua española y la difusión de la cultura en español?",
+   "options": [
+    "El Instituto Nacional de Administración Pública.",
+    "El Instituto Nacional de Estadística.",
+    "El Instituto Cervantes."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1038",
+   "tarea": 1,
+   "q": "¿Qué institución regula las normas de la lengua española?",
+   "options": [
+    "El Institut Ramon Llull.",
+    "El Instituto Cervantes.",
+    "La Real Academia Española."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1039",
+   "tarea": 1,
+   "q": "¿Dónde vive el presidente del Gobierno?",
+   "options": [
+    "En el Palacio Real.",
+    "En el Palacio de la Zarzuela.",
+    "En el Palacio de la Moncloa."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1040",
+   "tarea": 1,
+   "q": "¿Cuál de los siguientes cuerpos forma parte de las Fuerzas Armadas de España?",
+   "options": [
+    "La Policía Foral.",
+    "La Guardia Civil.",
+    "El Ejército del Aire."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1041",
+   "tarea": 1,
+   "q": "¿Quiénes forman parte del Gobierno?",
+   "options": [
+    "Los ministros.",
+    "Los concejales.",
+    "Los alcaldes."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1042",
+   "tarea": 1,
+   "q": "España es un…",
+   "options": [
+    "estado social y democrático de Derecho.",
+    "estado libre asociado.",
+    "estado confederado."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1043",
+   "tarea": 1,
+   "q": "¿Cuál de las siguientes siglas corresponde a un partido político?",
+   "options": [
+    "PP.",
+    "PIB.",
+    "UE."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1044",
+   "tarea": 1,
+   "q": "¿Qué título tiene la futura reina, hija del rey?",
+   "options": [
+    "Princesa de Asturias.",
+    "Princesa de Aragón.",
+    "Duquesa de Alba."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1045",
+   "tarea": 1,
+   "q": "¿Con qué rey se restaura la democracia en España después del régimen de Franco?",
+   "options": [
+    "Con Carlos III.",
+    "Con Alfonso XIII.",
+    "Con Juan Carlos I."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1046",
+   "tarea": 1,
+   "q": "¿En qué año se aprobó la Constitución española?",
+   "options": [
+    "En 1957.",
+    "En 1978.",
+    "En 2001."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1047",
+   "tarea": 1,
+   "q": "¿Cuántas comunidades autónomas tienen su propia bandera?",
+   "options": [
+    "Ninguna.",
+    "Todas.",
+    "Las que tienen una lengua cooficial."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1048",
+   "tarea": 1,
+   "q": "¿Qué organismo oficial atiende las quejas de los ciudadanos por el mal funcionamiento de las administraciones?",
+   "options": [
+    "La Oficina de Atención al Consumidor.",
+    "La Policía Nacional.",
+    "El Defensor del Pueblo."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1049",
+   "tarea": 1,
+   "q": "¿Qué lugar ocupa España entre los países de la Unión Europea por su extensión?",
+   "options": [
+    "El primero.",
+    "El tercero.",
+    "El segundo."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1050",
+   "tarea": 1,
+   "q": "¿A cuál de las siguientes organizaciones internacionales pertenece España?",
+   "options": [
+    "Comunidad de Estados Independientes (CEI).",
+    "Fondo Monetario Internacional (FMI).",
+    "Unión Económica Euroasiática (UEE)."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1051",
+   "tarea": 1,
+   "q": "En la organización de la Administración se distinguen tres niveles: central, autonómica y…",
+   "options": [
+    "estatal.",
+    "regional.",
+    "local."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1052",
+   "tarea": 1,
+   "q": "El poder legislativo corresponde...",
+   "options": [
+    "al presidente y los ministros.",
+    "a los jueces y magistrados.",
+    "a los diputados y senadores."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1053",
+   "tarea": 1,
+   "q": "¿Dónde vive el rey?",
+   "options": [
+    "En el Palacio de la Moneda.",
+    "En el Palacio de la Zarzuela.",
+    "En el Palacio de la Moncloa."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1054",
+   "tarea": 1,
+   "q": "El nombre oficial del parlamento español es…",
+   "options": [
+    "Cortes Generales.",
+    "Congreso de los Diputados.",
+    "Senado."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1055",
+   "tarea": 1,
+   "q": "El Instituto de Comercio Exterior de España, el Instituto de las Mujeres y la Dirección General de Tráfico…",
+   "options": [
+    "son organismos autónomos.",
+    "dependen de ministerios.",
+    "son organismos internacionales."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1056",
+   "tarea": 1,
+   "q": "¿Quién puede reinar en España?",
+   "options": [
+    "Solo los hombres.",
+    "Solo las mujeres.",
+    "Tanto los hombres como las mujeres."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1057",
+   "tarea": 1,
+   "q": "El Tribunal de Cuentas depende…",
+   "options": [
+    "de la Presidencia del Gobierno.",
+    "de las Cortes Generales.",
+    "del Ministerio de Hacienda."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1058",
+   "tarea": 1,
+   "q": "¿Quién es la tercera autoridad del Estado, después del rey y el presidente del Gobierno?",
+   "options": [
+    "El presidente del Senado.",
+    "El ministro de Economía.",
+    "El presidente del Congreso de los Diputados."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1059",
+   "tarea": 1,
+   "q": "¿Qué lengua cooficial se habla en las Islas Baleares?",
+   "options": [
+    "Gallego.",
+    "Catalán.",
+    "Euskera."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1060",
+   "tarea": 1,
+   "q": "La Constitución defiende valores tales como la libertad, la igualdad, el pluralismo político y…",
+   "options": [
+    "la justicia.",
+    "la solidaridad.",
+    "la fraternidad."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1061",
+   "tarea": 1,
+   "q": "Cuando una ley ya está aprobada, ¿qué necesita para poder aplicarse?",
+   "options": [
+    "Nada.",
+    "Normas que la desarrollen.",
+    "Ser revisada por el Parlamento."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1062",
+   "tarea": 1,
+   "q": "¿Cuál es la población actual de España?",
+   "options": [
+    "Alrededor de 40 millones.",
+    "Alrededor de 50 millones.",
+    "Alrededor de 60 millones."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1063",
+   "tarea": 1,
+   "q": "¿Cuál de estos es un órgano consultivo del Gobierno de España?",
+   "options": [
+    "El Parlamento Europeo.",
+    "El Consejo de Estado.",
+    "El Tribunal Constitucional."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1064",
+   "tarea": 1,
+   "q": "¿Quién dirige la política interior y exterior de España?",
+   "options": [
+    "El rey.",
+    "El Gobierno.",
+    "El Congreso de los Diputados."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1065",
+   "tarea": 1,
+   "q": "El Defensor del Pueblo depende…",
+   "options": [
+    "del Consejo de Ministros.",
+    "del Tribunal de Cuentas.",
+    "de las Cortes Generales."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1066",
+   "tarea": 1,
+   "q": "El Instituto Etxepare se encarga de la promoción y la enseñanza del…",
+   "options": [
+    "euskera y la cultura vasca.",
+    "bable y la cultura asturiana.",
+    "gallego y la cultura galaica."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1067",
+   "tarea": 1,
+   "q": "¿Cuál de estas ciudades se encuentra entre las 10 más pobladas de España?",
+   "options": [
+    "Cádiz.",
+    "Málaga.",
+    "Albacete."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1068",
+   "tarea": 1,
+   "q": "¿Quién puede realizar trámites en línea ante la Administración Pública?",
+   "options": [
+    "Jueces y magistrados.",
+    "Cualquier ciudadano.",
+    "Abogados colegiados."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1069",
+   "tarea": 1,
+   "q": "¿Cómo se llama el rey de España?",
+   "options": [
+    "Juan Carlos I.",
+    "Felipe VI.",
+    "Alfonso XIII."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1070",
+   "tarea": 1,
+   "q": "¿Cómo se llama el órgano de gobierno de los jueces y magistrados?",
+   "options": [
+    "Tribunal Supremo.",
+    "Consejo General del Poder Judicial.",
+    "Consejo de Estado."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1071",
+   "tarea": 1,
+   "q": "¿Quién aprueba los presupuestos generales del Estado?",
+   "options": [
+    "Las Cortes Generales.",
+    "El Tribunal de Cuentas.",
+    "El Gobierno de España."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1072",
+   "tarea": 1,
+   "q": "La Constitución española es…",
+   "options": [
+    "la ley fundamental.",
+    "parte de otra ley.",
+    "una ley secundaria."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1073",
+   "tarea": 1,
+   "q": "Las Cortes Generales están compuestas por el Senado y…",
+   "options": [
+    "el Congreso de los Diputados.",
+    "el Tribunal Supremo.",
+    "el Consejo de Estado."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1074",
+   "tarea": 1,
+   "q": "¿Quién elabora las leyes?",
+   "options": [
+    "El poder ejecutivo.",
+    "El poder legislativo.",
+    "El poder judicial."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1075",
+   "tarea": 1,
+   "q": "La defensa de la integridad territorial de España corresponde a…",
+   "options": [
+    "la Policía Nacional y la Guardia Civil.",
+    "las Fuerzas Armadas.",
+    "la Policía Nacional y las policías autonómicas."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1076",
+   "tarea": 1,
+   "q": "El Ejército español participa desde 1989 en misiones de paz de la…",
+   "options": [
+    "Organización de Estados Iberoamericanos (OEI).",
+    "Unión Europea Occidental (UEO).",
+    "Organización de las Naciones Unidas (ONU)."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1077",
+   "tarea": 1,
+   "q": "¿Quién vigila puertos y aeropuertos, fronteras y costas?",
+   "options": [
+    "La Guardia Civil.",
+    "La Policía local.",
+    "La Policía Nacional."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1078",
+   "tarea": 1,
+   "q": "¿Quién hace el control de pasaportes en las fronteras de España?",
+   "options": [
+    "La Guardia Civil.",
+    "La Policía local.",
+    "La Policía Nacional."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1079",
+   "tarea": 1,
+   "q": "¿Cuál de los siguientes políticos ha sido presidente del Gobierno en España?",
+   "options": [
+    "Manuel Fraga.",
+    "José María Aznar.",
+    "Yolanda Díaz."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1080",
+   "tarea": 1,
+   "q": "¿Cómo se llama la policía autonómica de Cataluña?",
+   "options": [
+    "Guardia Civil.",
+    "Ertzaintza.",
+    "Mossos d'Esquadra."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1081",
+   "tarea": 1,
+   "q": "¿Cómo se llama la policía autonómica del País Vasco?",
+   "options": [
+    "Ertzaintza.",
+    "Guardia Civil.",
+    "Mossos d'Esquadra."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1082",
+   "tarea": 1,
+   "q": "¿Desde qué año es rey Felipe VI?",
+   "options": [
+    "Desde 1975.",
+    "Desde 2014.",
+    "Desde 2020."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1083",
+   "tarea": 1,
+   "q": "¿Quién regula el tráfico en los pueblos y ciudades?",
+   "options": [
+    "La Guardia Civil.",
+    "Protección Civil.",
+    "La Policía Local."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1084",
+   "tarea": 1,
+   "q": "¿Quién puede presentar una queja al Defensor del Pueblo?",
+   "options": [
+    "Solo los ciudadanos legalmente residentes.",
+    "Solo los españoles mayores de 18 años.",
+    "Todos los ciudadanos, españoles o extranjeros."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1085",
+   "tarea": 1,
+   "q": "En España el voto en las elecciones es…",
+   "options": [
+    "un derecho.",
+    "un deber.",
+    "una obligación."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1086",
+   "tarea": 1,
+   "q": "¿Quién vigila el tráfico en las carreteras?",
+   "options": [
+    "La Guardia Civil.",
+    "La Policía Nacional.",
+    "El Ejército de Tierra."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1087",
+   "tarea": 1,
+   "q": "¿Qué organismo se encarga de recaudar los impuestos?",
+   "options": [
+    "El Tribunal de Cuentas.",
+    "La Agencia Tributaria.",
+    "El Consejo Económico y Social."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1088",
+   "tarea": 1,
+   "q": "¿Dónde se publican las leyes nacionales?",
+   "options": [
+    "En el boletín del Instituto Nacional de Estadística (INE).",
+    "En el Portal de la Administración Electrónica (PAe).",
+    "En el Boletín Oficial del Estado (BOE)."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1089",
+   "tarea": 1,
+   "q": "¿Cómo se llaman los órganos de gobierno que solo existen en Canarias?",
+   "options": [
+    "Cabildos.",
+    "Consejos insulares.",
+    "Diputaciones."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1090",
+   "tarea": 1,
+   "q": "¿Cuál de estos trámites administrativos puede realizarse en la sede electrónica?",
+   "options": [
+    "Tramitar el DNI.",
+    "Renovar el pasaporte.",
+    "Pagar los impuestos."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1091",
+   "tarea": 1,
+   "q": "¿Cuál es el número de teléfono de información de la Administración General del Estado?",
+   "options": [
+    "010.",
+    "060.",
+    "091."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1092",
+   "tarea": 1,
+   "q": "España está organizada en…",
+   "options": [
+    "cantones.",
+    "comunidades autónomas.",
+    "estados federales."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1093",
+   "tarea": 1,
+   "q": "¿Cuántos partidos políticos hay en España?",
+   "options": [
+    "Ninguno.",
+    "Uno.",
+    "Muchos."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1094",
+   "tarea": 1,
+   "q": "¿Dónde se vota para elegir al presidente del Gobierno?",
+   "options": [
+    "En el Palacio de la Moncloa.",
+    "En el Congreso de los Diputados.",
+    "En el Senado."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1095",
+   "tarea": 1,
+   "q": "¿Quién tiene el mando supremo de las Fuerzas Armadas?",
+   "options": [
+    "El rey.",
+    "El presidente del Gobierno.",
+    "El ministro de Defensa."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1096",
+   "tarea": 1,
+   "q": "¿Quién es el representante del Estado en una comunidad autónoma?",
+   "options": [
+    "El presidente de la comunidad autónoma.",
+    "El delegado del Gobierno.",
+    "El presidente de la Asamblea autonómica."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1097",
+   "tarea": 1,
+   "q": "¿Cuántas provincias hay en España?",
+   "options": [
+    "45.",
+    "50.",
+    "55."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1098",
+   "tarea": 1,
+   "q": "La enseñanza de las lenguas cooficiales es competencia…",
+   "options": [
+    "del Estado.",
+    "de la comunidad autónoma.",
+    "de la provincia."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1099",
+   "tarea": 1,
+   "q": "El poder ejecutivo corresponde…",
+   "options": [
+    "al Gobierno del Estado.",
+    "al Congreso y al Senado.",
+    "a los jueces y magistrados."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1100",
+   "tarea": 1,
+   "q": "¿Cuántas cámaras hay en el Parlamento español?",
+   "options": [
+    "Una.",
+    "Dos.",
+    "Tres."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1101",
+   "tarea": 1,
+   "q": "El suministro de agua y el alumbrado de las ciudades es competencia…",
+   "options": [
+    "del ayuntamiento.",
+    "del Gobierno autonómico.",
+    "del Ministerio de Obras Públicas y Urbanismo."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1102",
+   "tarea": 1,
+   "q": "En materias como nacionalidad, inmigración, emigración o extranjería solo tiene competencia…",
+   "options": [
+    "el Estado.",
+    "las comunidades autónomas.",
+    "los ayuntamientos."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1103",
+   "tarea": 1,
+   "q": "¿Cuántas mujeres han sido presidentas de Gobierno en España?",
+   "options": [
+    "Ninguna.",
+    "Una.",
+    "Dos."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1104",
+   "tarea": 1,
+   "q": "Las relaciones internacionales son competencia…",
+   "options": [
+    "del Estado.",
+    "de las comunidades autónomas.",
+    "de los ayuntamientos."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1105",
+   "tarea": 1,
+   "q": "El ayuntamiento está formado por el alcalde y…",
+   "options": [
+    "los concejales.",
+    "los diputados.",
+    "los senadores."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1106",
+   "tarea": 1,
+   "q": "¿Quiénes forman el gobierno de las comunidades autónomas?",
+   "options": [
+    "El presidente y los ministros.",
+    "El alcalde y los concejales.",
+    "El presidente y los consejeros."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1107",
+   "tarea": 1,
+   "q": "¿Cuál es el órgano de gobierno en los municipios?",
+   "options": [
+    "El ayuntamiento.",
+    "La diputación.",
+    "El cabildo."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1108",
+   "tarea": 1,
+   "q": "¿Cómo se llaman los órganos de gobierno de las provincias españolas?",
+   "options": [
+    "Cabildos.",
+    "Consejos insulares.",
+    "Diputaciones."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1109",
+   "tarea": 1,
+   "q": "¿Cuál es el órgano superior del poder ejecutivo?",
+   "options": [
+    "El Gobierno.",
+    "Las Fuerzas Armadas.",
+    "Las Cortes Generales."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1110",
+   "tarea": 1,
+   "q": "El idioma español también se llama…",
+   "options": [
+    "aragonés.",
+    "castellano.",
+    "leonés."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1111",
+   "tarea": 1,
+   "q": "¿A quiénes se elige en las elecciones al Parlamento Europeo?",
+   "options": [
+    "A los ministros europeos.",
+    "A los consejeros delegados.",
+    "A los eurodiputados."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1112",
+   "tarea": 1,
+   "q": "Los españoles pueden votar a partir de los…",
+   "options": [
+    "16 años.",
+    "18 años.",
+    "21 años."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1113",
+   "tarea": 1,
+   "q": "Algunos ciudadanos extranjeros pueden votar en las elecciones…",
+   "options": [
+    "municipales.",
+    "autonómicas.",
+    "generales."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1114",
+   "tarea": 1,
+   "q": "¿Quién revisa los ingresos y gastos del Estado?",
+   "options": [
+    "El Banco de España.",
+    "La Agencia Tributaria.",
+    "El Tribunal de Cuentas."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1115",
+   "tarea": 1,
+   "q": "¿A quiénes se elige en las elecciones generales?",
+   "options": [
+    "A los senadores y diputados.",
+    "A los eurodiputados.",
+    "A los concejales."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1116",
+   "tarea": 1,
+   "q": "¿Cuántos miembros tiene el Congreso de los Diputados?",
+   "options": [
+    "300.",
+    "350.",
+    "400."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1117",
+   "tarea": 1,
+   "q": "Los municipios y provincias forman parte de la Administración…",
+   "options": [
+    "autonómica.",
+    "local.",
+    "central."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "1118",
+   "tarea": 1,
+   "q": "La comunidad autónoma más poblada de España es…",
+   "options": [
+    "Andalucía.",
+    "Cataluña.",
+    "Castilla y León."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1119",
+   "tarea": 1,
+   "q": "¿Cómo se llama la organización que defiende los intereses de los trabajadores?",
+   "options": [
+    "Asociación.",
+    "Partido.",
+    "Sindicato."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "1120",
+   "tarea": 1,
+   "q": "¿Quién elige al presidente del Gobierno?",
+   "options": [
+    "El Congreso de los Diputados.",
+    "El rey.",
+    "El Tribunal Supremo."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2001",
+   "tarea": 2,
+   "q": "En España, la Constitución obliga a todos los ciudadanos a practicar una religión.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "2002",
+   "tarea": 2,
+   "q": "Los españoles que obtienen la nacionalidad por residencia deben esperar tres años para poder votar en las elecciones.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "2003",
+   "tarea": 2,
+   "q": "En España, la Constitución prohíbe la tortura y la pena de muerte.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2004",
+   "tarea": 2,
+   "q": "El funcionamiento de los partidos políticos tiene que ser democrático.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2005",
+   "tarea": 2,
+   "q": "Se puede obligar a alguien a decir cuáles son sus ideas políticas o religiosas.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "2006",
+   "tarea": 2,
+   "q": "Se puede limitar a una persona el derecho a entrar y salir libremente de España por motivos ideológicos.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "2007",
+   "tarea": 2,
+   "q": "La educación primaria (de 6 a 12 años) es gratuita y obligatoria.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2008",
+   "tarea": 2,
+   "q": "La Constitución garantiza el derecho de los españoles a una vivienda digna.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2009",
+   "tarea": 2,
+   "q": "En España la policía puede entrar en cualquier casa sin resolución judicial en cualquier momento.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "2010",
+   "tarea": 2,
+   "q": "Se garantiza el secreto de las comunicaciones de los españoles, salvo resolución judicial.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2011",
+   "tarea": 2,
+   "q": "La Constitución reconoce el derecho de los ciudadanos a asociarse libremente.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2012",
+   "tarea": 2,
+   "q": "Los profesores pueden enseñar con libertad, dentro de los límites de la Constitución.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2013",
+   "tarea": 2,
+   "q": "La Constitución reconoce únicamente los derechos fundamentales de los españoles.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "2014",
+   "tarea": 2,
+   "q": "Los ciudadanos deben colaborar con los jueces si se lo piden.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2015",
+   "tarea": 2,
+   "q": "La ley limita el acceso de terceras personas a datos de carácter personal.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2016",
+   "tarea": 2,
+   "q": "La libertad de prensa está limitada por el respeto al honor de las personas.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2017",
+   "tarea": 2,
+   "q": "En España las causas de separación y divorcio están reguladas por la ley.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2018",
+   "tarea": 2,
+   "q": "La atención sanitaria gratuita es solo para personas mayores de 65 años.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "2019",
+   "tarea": 2,
+   "q": "En España los hombres y las mujeres tienen los mismos derechos.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2020",
+   "tarea": 2,
+   "q": "La enseñanza obligatoria consta de dos etapas: educación primaria y educación secundaria obligatoria.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2021",
+   "tarea": 2,
+   "q": "En España hay una religión oficial.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "2022",
+   "tarea": 2,
+   "q": "La atención sanitaria pública es gratuita.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2023",
+   "tarea": 2,
+   "q": "La enseñanza básica en España es solo para los extranjeros.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "2024",
+   "tarea": 2,
+   "q": "En España está reconocido el derecho de asociación.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2025",
+   "tarea": 2,
+   "q": "¿Garantiza la ley el cumplimiento de los convenios colectivos?",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2026",
+   "tarea": 2,
+   "q": "Los trabajadores tienen derecho a hacer huelga.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2027",
+   "tarea": 2,
+   "q": "La libertad ideológica está garantizada solo en parte del territorio nacional.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "2028",
+   "tarea": 2,
+   "q": "Todos los ciudadanos tienen acceso al sistema de Seguridad Social público, excepto si están desempleados.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "2029",
+   "tarea": 2,
+   "q": "Todos tienen derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona, así como el deber de conservarlo.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2030",
+   "tarea": 2,
+   "q": "En España, los poderes públicos deben proteger la salud y promover el deporte.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2031",
+   "tarea": 2,
+   "q": "La enseñanza básica en España es obligatoria y gratuita.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2032",
+   "tarea": 2,
+   "q": "La ley prohíbe la discriminación por cualquier circunstancia personal o social.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2033",
+   "tarea": 2,
+   "q": "En España, los ciudadanos pueden desplazarse libremente por todo el territorio nacional.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2034",
+   "tarea": 2,
+   "q": "Los jueces administran la justicia en España según las indicaciones del Gobierno.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "2035",
+   "tarea": 2,
+   "q": "Los españoles deben ayudar en los casos de catástrofe o calamidad pública.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2036",
+   "tarea": 2,
+   "q": "En España los ciudadanos pueden elegir en qué ciudad quieren vivir.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "3001",
+   "tarea": 3,
+   "q": "¿Dónde están Cáceres y Badajoz?",
+   "options": [
+    "En el Principado de Asturias.",
+    "En Andalucía.",
+    "En Extremadura."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "3002",
+   "tarea": 3,
+   "q": "¿Cuál es la capital la Comunidad Valenciana?",
+   "options": [
+    "Alicante.",
+    "Castellón de la Plana.",
+    "Valencia."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "3003",
+   "tarea": 3,
+   "q": "¿Dónde están las islas Baleares?",
+   "options": [
+    "En el mar Cantábrico.",
+    "En el mar Mediterráneo.",
+    "En el océano Atlántico."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "3004",
+   "tarea": 3,
+   "q": "¿Cómo se llama la extensa llanura situada en el centro de la península ibérica?",
+   "options": [
+    "Marisma.",
+    "Cordillera.",
+    "Meseta."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "3005",
+   "tarea": 3,
+   "q": "El parque nacional de Ordesa está en...",
+   "options": [
+    "Aragón.",
+    "Navarra.",
+    "Castilla-La Mancha."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "3006",
+   "tarea": 3,
+   "q": "¿En qué comunidad autónoma están Guadalajara y Cuenca?",
+   "options": [
+    "En Castilla y León.",
+    "En Castilla-La Mancha.",
+    "En Cantabria."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "3007",
+   "tarea": 3,
+   "q": "¿Qué comunidad autónoma tiene como capital Santiago de Compostela?",
+   "options": [
+    "Galicia.",
+    "Asturias.",
+    "Cantabria."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "3008",
+   "tarea": 3,
+   "q": "¿Dónde está Almería?",
+   "options": [
+    "En Andalucía.",
+    "En Canarias.",
+    "En Aragón."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "3009",
+   "tarea": 3,
+   "q": "¿Cuál es la capital de la comunidad autónoma de Andalucía?",
+   "options": [
+    "Málaga.",
+    "Córdoba.",
+    "Sevilla."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "3010",
+   "tarea": 3,
+   "q": "¿Cuál de estos ríos desemboca en el mar Mediterráneo?",
+   "options": [
+    "El Tajo.",
+    "El Júcar.",
+    "El Duero."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "3011",
+   "tarea": 3,
+   "q": "¿Dónde está el monte Aneto?",
+   "options": [
+    "En los Pirineos.",
+    "En el Sistema Central.",
+    "En Sierra Nevada."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "3012",
+   "tarea": 3,
+   "q": "La ciudad de Vitoria-Gasteiz es la sede administrativa de…",
+   "options": [
+    "Navarra.",
+    "País Vasco.",
+    "La Rioja."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "3013",
+   "tarea": 3,
+   "q": "España se divide en…",
+   "options": [
+    "departamentos y regiones.",
+    "comunidades y ciudades autónomas.",
+    "regiones autónomas y distritos."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "3014",
+   "tarea": 3,
+   "q": "El parque nacional de Aigüestortes está en...",
+   "options": [
+    "Cataluña.",
+    "Aragón",
+    "Castilla y León."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "3015",
+   "tarea": 3,
+   "q": "En el norte de África están Ceuta y…",
+   "options": [
+    "Almería.",
+    "Melilla.",
+    "Cádiz."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "3016",
+   "tarea": 3,
+   "q": "¿En qué lugar de España hay un clima que se caracteriza por inviernos fríos y veranos muy calurosos?",
+   "options": [
+    "Canarias.",
+    "Comunidad Valenciana.",
+    "Madrid."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "3017",
+   "tarea": 3,
+   "q": "¿Cuál de estos ríos desemboca en el océano Atlántico?",
+   "options": [
+    "El Guadalquivir.",
+    "El Manzanares.",
+    "El Júcar."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "3018",
+   "tarea": 3,
+   "q": "¿Cuál de estas provincias forma parte de la Comunidad de Castilla y León?",
+   "options": [
+    "Burgos.",
+    "Huesca.",
+    "Guadalajara."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "3019",
+   "tarea": 3,
+   "q": "¿En qué comunidad autónoma está la ciudad de Huesca?",
+   "options": [
+    "Castilla-La Mancha.",
+    "Aragón.",
+    "Extremadura."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "3020",
+   "tarea": 3,
+   "q": "Canarias tiene un clima…",
+   "options": [
+    "mediterráneo.",
+    "oceánico.",
+    "subtropical."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "3021",
+   "tarea": 3,
+   "q": "El principal río que desemboca en el mar Mediterráneo es el…",
+   "options": [
+    "Ebro.",
+    "Duero.",
+    "Tajo."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "3022",
+   "tarea": 3,
+   "q": "España está entre los países de Europa más…",
+   "options": [
+    "lluviosos.",
+    "montañosos.",
+    "fríos."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "3023",
+   "tarea": 3,
+   "q": "¿En qué comunidad autónoma está el parque nacional de Monfragüe?",
+   "options": [
+    "En Extremadura.",
+    "En Aragón.",
+    "En Cantabria."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "3024",
+   "tarea": 3,
+   "q": "¿Cuál es la capital de la comunidad autónoma de Extremadura?",
+   "options": [
+    "Cáceres.",
+    "Badajoz.",
+    "Mérida."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "4001",
+   "tarea": 4,
+   "q": "Los personajes principales de la novela el Quijote son don Quijote y…",
+   "options": [
+    "Don Juan.",
+    "Sancho Panza.",
+    "Doña Inés."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "4002",
+   "tarea": 4,
+   "q": "¿Qué científica española es reconocida por sus investigaciones?",
+   "options": [
+    "Almudena Grandes.",
+    "Montserrat Caballé.",
+    "Margarita Salas."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "4003",
+   "tarea": 4,
+   "q": "¿Quién escribió La casa de Bernarda Alba?",
+   "options": [
+    "Federico García Lorca.",
+    "Miguel de Cervantes.",
+    "Antonio Machado."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4004",
+   "tarea": 4,
+   "q": "¿Quién escribió Nada, una novela sobre la posguerra española?",
+   "options": [
+    "Carmen Laforet.",
+    "Ana María Matute.",
+    "María Dueñas."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4005",
+   "tarea": 4,
+   "q": "¿Qué músico compuso El amor brujo?",
+   "options": [
+    "Manuel de Falla.",
+    "Isaac Albéniz.",
+    "Joaquín Rodrigo."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4006",
+   "tarea": 4,
+   "q": "¿Qué es típico en la Noche de San Juan?",
+   "options": [
+    "Comer uvas.",
+    "Encender hogueras.",
+    "Regalar libros."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "4007",
+   "tarea": 4,
+   "q": "¿Cuál es el instrumento más característico de la música flamenca?",
+   "options": [
+    "La gaita.",
+    "La guitarra.",
+    "El piano."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "4008",
+   "tarea": 4,
+   "q": "Isabel Coixet es una…",
+   "options": [
+    "cantante pop.",
+    "bailarina clásica.",
+    "directora de cine."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "4009",
+   "tarea": 4,
+   "q": "Una de las cantantes españolas más famosas actualmente es...",
+   "options": [
+    "Rosalía.",
+    "Marisol.",
+    "Lola Flores."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4010",
+   "tarea": 4,
+   "q": "¿En qué ciudad de España hay una mezquita que es Patrimonio de la Humanidad?",
+   "options": [
+    "Santiago de Compostela.",
+    "Madrid.",
+    "Córdoba."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "4011",
+   "tarea": 4,
+   "q": "¿En qué ciudad de España se encuentra La Alhambra, que es Patrimonio de la Humanidad?",
+   "options": [
+    "En Sevilla.",
+    "En Córdoba.",
+    "En Granada."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "4012",
+   "tarea": 4,
+   "q": "¿Cuál es el nombre de la directora española que ha destacado por su mirada crítica y por modernizar el cine nacional?",
+   "options": [
+    "Pilar Miró.",
+    "Sara Baras.",
+    "Penélope Cruz."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4013",
+   "tarea": 4,
+   "q": "¿Qué novela de éxito ha escrito Irene Vallejo?",
+   "options": [
+    "El infinito en un junco.",
+    "El tiempo entre costuras.",
+    "El camino."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4014",
+   "tarea": 4,
+   "q": "¿Cómo se llama la mayor institución pública dedicada a la investigación en España?",
+   "options": [
+    "Real Academia Española (RAE).",
+    "Consejo Superior de investigaciones Científicas (CSIC).",
+    "La sociedad General de Autores (SGAE)."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "4015",
+   "tarea": 4,
+   "q": "Paco de Lucía fue un famoso….",
+   "options": [
+    "científico.",
+    "guitarrista.",
+    "pintor."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "4016",
+   "tarea": 4,
+   "q": "¿Qué celebramos el 24 de diciembre?",
+   "options": [
+    "Carnaval.",
+    "Nochebuena.",
+    "San Juan."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "4017",
+   "tarea": 4,
+   "q": "¿Qué cante y baile típico está presente en casi toda España?",
+   "options": [
+    "La sardana.",
+    "La muñeira.",
+    "La jota."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "4018",
+   "tarea": 4,
+   "q": "¿Quién fue Clara Campoamor?",
+   "options": [
+    "Una defensora de los derechos de la mujer.",
+    "Una cantante lírica.",
+    "Una directora de cine."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4019",
+   "tarea": 4,
+   "q": "¿Qué canciones típicas se cantan en Navidad?",
+   "options": [
+    "Flamenco.",
+    "Villancicos.",
+    "Jotas."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "4020",
+   "tarea": 4,
+   "q": "La Liga y la Copa del Rey son competiciones de…",
+   "options": [
+    "natación.",
+    "atletismo.",
+    "fútbol."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "4021",
+   "tarea": 4,
+   "q": "¿Quién ha recibido el premio Nobel de Literatura?",
+   "options": [
+    "María Zambrano.",
+    "Pablo Picasso.",
+    "Vicente Aleixandre."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "4022",
+   "tarea": 4,
+   "q": "¿Qué fiesta se celebra en Pamplona el 7 de julio?",
+   "options": [
+    "Los Sanfermines.",
+    "Las Fallas.",
+    "La Feria de Abril."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4023",
+   "tarea": 4,
+   "q": "Teresa Perales y Daniel Molina son...",
+   "options": [
+    "campeones paraolímpicos.",
+    "músicos famosos.",
+    "artistas de cine."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4024",
+   "tarea": 4,
+   "q": "¿Qué toman los españoles la noche del 31 de diciembre para celebrar el cambio de año?",
+   "options": [
+    "Lentejas.",
+    "Uvas.",
+    "Aceitunas."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "4025",
+   "tarea": 4,
+   "q": "¿Qué mujer es autora del cuadro La verbena?",
+   "options": [
+    "Maruja Mallo.",
+    "Carmen Maura.",
+    "Clara Lago."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4026",
+   "tarea": 4,
+   "q": "¿En qué museo español puedes ver el cuadro Guernica de Picasso?",
+   "options": [
+    "Museo del Prado.",
+    "Museo Reina Sofía.",
+    "Museo Thyssen-Bornemisza."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "4027",
+   "tarea": 4,
+   "q": "¿Qué escritora española escribe en otra lengua oficial de España?",
+   "options": [
+    "Mercè Rodoreda.",
+    "Almudena Grandes.",
+    "Ana María Matute."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4028",
+   "tarea": 4,
+   "q": "¿Qué tres culturas convivieron en la España medieval?",
+   "options": [
+    "La cristiana, la judía y la musulmana.",
+    "La fenicia, la judía y la musulmana.",
+    "La griega, la cristiana y la judía."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4029",
+   "tarea": 4,
+   "q": "El 6 de diciembre se celebra en España…",
+   "options": [
+    "el Día de la Constitución.",
+    "la llegada de Colón a América.",
+    "el Día del Libro."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4030",
+   "tarea": 4,
+   "q": "¿Qué ciudad fue un centro científico en Al-Ándalus, donde se estudiaba medicina y astronomía?",
+   "options": [
+    "Barcelona.",
+    "Madrid.",
+    "Córdoba."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "4031",
+   "tarea": 4,
+   "q": "¿En qué ciudad española está el Museo Guggenheim?",
+   "options": [
+    "Bilbao.",
+    "Madrid.",
+    "Valencia."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4032",
+   "tarea": 4,
+   "q": "El Premio Cervantes se da a…",
+   "options": [
+    "actores.",
+    "escritores.",
+    "pintores."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "4033",
+   "tarea": 4,
+   "q": "¿Qué premio reconoce a los mejores actores y películas?",
+   "options": [
+    "Premio Goya.",
+    "Premio Nobel.",
+    "Premio Cervantes."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4034",
+   "tarea": 4,
+   "q": "¿Qué premios promueven en España valores científicos, culturales y humanísticos?",
+   "options": [
+    "Los Premios Cervantes.",
+    "Los Premios Princesa de Asturias.",
+    "Los Premios Goya."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "4035",
+   "tarea": 4,
+   "q": "¿Cuál de estos deportes es muy popular en España?",
+   "options": [
+    "El fútbol.",
+    "El esquí",
+    "El golf."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "4036",
+   "tarea": 4,
+   "q": "¿Cuál de estos deportistas juega al tenis?",
+   "options": [
+    "Pau Gasol.",
+    "Carlos Sainz.",
+    "Carlos Alcaraz."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5001",
+   "tarea": 5,
+   "q": "¿Qué documento deben solicitar los extranjeros para residir legalmente en España?",
+   "options": [
+    "El Documento Nacional de Identidad (DNI).",
+    "La Tarjeta de Identidad de Extranjero (TIE).",
+    "El certificado de empadronamiento."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5002",
+   "tarea": 5,
+   "q": "¿Cuál es el documento que certifica el lugar de residencia del titular?",
+   "options": [
+    "El certificado de empadronamiento.",
+    "La partida de nacimiento.",
+    "El carné de conducir."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5003",
+   "tarea": 5,
+   "q": "¿A qué sustituye el registro electrónico individual?",
+   "options": [
+    "Al DNI.",
+    "Al permiso de conducir.",
+    "Al libro de familia."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5004",
+   "tarea": 5,
+   "q": "¿Cuál es la edad mínima para conducir un coche en España?",
+   "options": [
+    "16 años.",
+    "18 años.",
+    "20 años."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5005",
+   "tarea": 5,
+   "q": "El carné de conducir se hace en…",
+   "options": [
+    "la Dirección General de Tráfico (DGT).",
+    "la Policía Nacional.",
+    "el Registro Civil."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5006",
+   "tarea": 5,
+   "q": "Para sacar el carné de conducir hay que aprobar…",
+   "options": [
+    "un examen teórico.",
+    "un examen práctico.",
+    "un examen teórico y otro práctico."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5007",
+   "tarea": 5,
+   "q": "¿Dónde se tramita el libro de familia?",
+   "options": [
+    "En el Registro Civil.",
+    "En la Seguridad Social.",
+    "En las comisarías de policía."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5008",
+   "tarea": 5,
+   "q": "¿Cuál de estos canales de televisión es autonómico?",
+   "options": [
+    "Telecinco.",
+    "Nova.",
+    "Canal Sur."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5009",
+   "tarea": 5,
+   "q": "Si se tiene un hijo menor de 12 años se puede solicitar...",
+   "options": [
+    "un permiso de lactancia.",
+    "una reducción de la jornada laboral.",
+    "un permiso por nacimiento."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5010",
+   "tarea": 5,
+   "q": "¿Cuál es la tasa máxima de alcohol en sangre permitida a los conductores, en gramos por litro (g/l)?",
+   "options": [
+    "0,5.",
+    "0,7.",
+    "0,9."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5011",
+   "tarea": 5,
+   "q": "¿Cuál es el tipo de residencia más habitual en España?",
+   "options": [
+    "Casa rural.",
+    "Piso en un edificio de viviendas.",
+    "Chalé independiente."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5012",
+   "tarea": 5,
+   "q": "¿Qué comunidad autónoma es conocida por la calidad de su aceite de oliva?",
+   "options": [
+    "Cantabria.",
+    "Andalucía.",
+    "La Rioja."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5013",
+   "tarea": 5,
+   "q": "¿Cómo se llama la revisión que deben pasar obligatoriamente los coches?",
+   "options": [
+    "IBI (Impuesto sobre Bienes Inmuebles).",
+    "ITV (Inspección Técnica de Vehículos).",
+    "ITE (Inspección Técnica de Edificios)."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5014",
+   "tarea": 5,
+   "q": "El aperitivo que acompaña a la bebida en bares y restaurantes se llama...",
+   "options": [
+    "bocadillo.",
+    "tapa.",
+    "primer plato."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5015",
+   "tarea": 5,
+   "q": "¿Dónde se tramita la tarjeta sanitaria?",
+   "options": [
+    "En la comisaría de policía.",
+    "En el centro de salud.",
+    "En el Ministerio de Sanidad."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5016",
+   "tarea": 5,
+   "q": "¿Con cuántos hijos una familia es numerosa?",
+   "options": [
+    "Con 1 hijo.",
+    "Con 2 hijos.",
+    "Con 3 hijos."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5017",
+   "tarea": 5,
+   "q": "En España está permitido el matrimonio…",
+   "options": [
+    "solo entre personas del mismo sexo.",
+    "entre personas del mismo y diferente sexo.",
+    "solo entre personas de diferente sexo."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5018",
+   "tarea": 5,
+   "q": "Los propietarios de perros deben registrarlos en…",
+   "options": [
+    "el Ministerio de Justicia.",
+    "la comisaría de policía.",
+    "el ayuntamiento."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5019",
+   "tarea": 5,
+   "q": "Los principales ingredientes de la tortilla española son huevos y…",
+   "options": [
+    "pimientos.",
+    "patatas.",
+    "tomates."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5020",
+   "tarea": 5,
+   "q": "¿Cuál es uno de los platos más conocidos internacionalmente de la gastronomía española?",
+   "options": [
+    "Gazpacho.",
+    "Pizza.",
+    "Pasta."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5021",
+   "tarea": 5,
+   "q": "¿Cuál de estos canales de televisión es público?",
+   "options": [
+    "Tele 5.",
+    "La 1.",
+    "Antena 3."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5022",
+   "tarea": 5,
+   "q": "En una comunidad de vecinos, una de las normas es…",
+   "options": [
+    "abrir la puerta al cartero.",
+    "no molestar con ruido.",
+    "limpiar los espacios comunes."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5023",
+   "tarea": 5,
+   "q": "¿Cuál de estos es el principal ingrediente de la paella valenciana?",
+   "options": [
+    "Arroz.",
+    "Chorizo.",
+    "Garbanzos."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5024",
+   "tarea": 5,
+   "q": "La sidra es una bebida típica de…",
+   "options": [
+    "Asturias.",
+    "Valencia.",
+    "Canarias."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5025",
+   "tarea": 5,
+   "q": "Los españoles tienen dos apellidos, el primero…",
+   "options": [
+    "es obligatorio el de la madre.",
+    "es obligatorio el del padre.",
+    "puede ser el de la madre o el del padre."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5026",
+   "tarea": 5,
+   "q": "La Fiesta Nacional de España es el…",
+   "options": [
+    "6 de diciembre.",
+    "15 de agosto.",
+    "12 de octubre."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5027",
+   "tarea": 5,
+   "q": "¿Qué días suelen cerrar la mayoría de las tiendas o el pequeño comercio?",
+   "options": [
+    "Los lunes.",
+    "Los domingos.",
+    "Los sábados por la tarde."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5028",
+   "tarea": 5,
+   "q": "¿Dónde se hace el pasaporte?",
+   "options": [
+    "En el registro civil.",
+    "En una comisaría de policía.",
+    "En el ayuntamiento."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5029",
+   "tarea": 5,
+   "q": "El Ministerio de Igualdad es el encargado de luchar contra la violencia de género y la…",
+   "options": [
+    "separación.",
+    "discriminación.",
+    "solidaridad."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5030",
+   "tarea": 5,
+   "q": "¿Qué comunidad autónoma es conocida por la calidad de sus cavas?",
+   "options": [
+    "Galicia.",
+    "Cataluña.",
+    "Castilla-La Mancha."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5031",
+   "tarea": 5,
+   "q": "¿Qué documento se necesita para recibir atención médica en la sanidad pública?",
+   "options": [
+    "El pasaporte.",
+    "La tarjeta sanitaria.",
+    "El certificado de nacimiento."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5032",
+   "tarea": 5,
+   "q": "El horario de Canarias, con respecto a la Península, es de…",
+   "options": [
+    "dos horas menos.",
+    "una hora menos.",
+    "una hora más."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5033",
+   "tarea": 5,
+   "q": "Para acceder a la Universidad se debe superar una prueba de evaluación llamada…",
+   "options": [
+    "Selectividad.",
+    "Examen preuniversitario.",
+    "Prueba de Acceso a la Universidad."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5034",
+   "tarea": 5,
+   "q": "¿Cuál de estos productos necesita importar España de otros países?",
+   "options": [
+    "Petróleo.",
+    "Aceite de oliva.",
+    "Medicamentos."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5035",
+   "tarea": 5,
+   "q": "¿Qué tipo de impuestos tienen que pagar los ciudadanos en España?",
+   "options": [
+    "Impuestos directos como el IRPF.",
+    "Impuestos indirectos como el IVA.",
+    "Impuestos directos e indirectos."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5036",
+   "tarea": 5,
+   "q": "Los adultos sin bachillerato pueden estudiar en la universidad haciendo una prueba especial a partir de los…",
+   "options": [
+    "18 años.",
+    "23 años.",
+    "25 años."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5037",
+   "tarea": 5,
+   "q": "¿Dónde puede encontrarse la siguiente norma «No pisar el césped, ni arrancar flores»?",
+   "options": [
+    "En zonas de recreo.",
+    "En los teatros.",
+    "En los estadios de fútbol."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5038",
+   "tarea": 5,
+   "q": "El bachillerato en España…",
+   "options": [
+    "es obligatorio.",
+    "se compone de dos cursos académicos.",
+    "es la enseñanza a alumnos de 14 a 16 años."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5039",
+   "tarea": 5,
+   "q": "El Impuesto sobre el Valor Añadido (IVA) forma parte de los…",
+   "options": [
+    "impuestos indirectos.",
+    "impuestos sobre la renta.",
+    "impuestos sobre sociedades."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5040",
+   "tarea": 5,
+   "q": "¿Qué número reciben los trabajadores al comenzar su primer empleo?",
+   "options": [
+    "El de la Seguridad Social.",
+    "El del pasaporte.",
+    "El número de servicio."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5041",
+   "tarea": 5,
+   "q": "Los colegios públicos…",
+   "options": [
+    "pueden decidir su número de plazas.",
+    "pueden contratar a los profesores que quieran.",
+    "son gratuitos."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5042",
+   "tarea": 5,
+   "q": "¿Cuál de estos puertos es uno de los principales de España?",
+   "options": [
+    "Tenerife.",
+    "Alicante.",
+    "Algeciras."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5043",
+   "tarea": 5,
+   "q": "Un colegio concertado es un colegio privado que…",
+   "options": [
+    "recibe dinero de la Administración.",
+    "financian los padres de los alumnos.",
+    "recibe dinero de los bancos."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5044",
+   "tarea": 5,
+   "q": "España exporta productos principalmente a países…",
+   "options": [
+    "de Hispanoamérica.",
+    "de la Unión Europea.",
+    "del norte de África."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5045",
+   "tarea": 5,
+   "q": "Las bibliotecas públicas son gratuitas para…",
+   "options": [
+    "todos.",
+    "los parados.",
+    "los niños."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5046",
+   "tarea": 5,
+   "q": "¿Cuál de estos productos exporta España más que importa?",
+   "options": [
+    "Gas.",
+    "Ropa.",
+    "Calzado."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5047",
+   "tarea": 5,
+   "q": "Una persona mayor de 18 años puede obtener el título de Graduado en Educación Secundaria Obligatoria en…",
+   "options": [
+    "un Centro de Educación de Personas Adultas.",
+    "un centro de enseñanza primaria.",
+    "una universidad."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5048",
+   "tarea": 5,
+   "q": "La formación profesional…",
+   "options": [
+    "es para mayores de 25 años.",
+    "puede ser de grado medio o superior.",
+    "es obligatoria."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5049",
+   "tarea": 5,
+   "q": "¿Adónde vamos para ver al médico de familia o al pediatra?",
+   "options": [
+    "Al hospital.",
+    "Al centro de salud.",
+    "A la farmacia."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5050",
+   "tarea": 5,
+   "q": "¿Para cuántos años vale la tarjeta sanitaria europea?",
+   "options": [
+    "Para un año.",
+    "Para dos años.",
+    "Para 10 años."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5051",
+   "tarea": 5,
+   "q": "¿A qué hora se cena normalmente en España?",
+   "options": [
+    "A las 18 h.",
+    "A las 23 h.",
+    "A las 21 o 22 h."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5052",
+   "tarea": 5,
+   "q": "¿Cuál es el número de teléfono único para cualquier emergencia?",
+   "options": [
+    "060.",
+    "112.",
+    "911."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5053",
+   "tarea": 5,
+   "q": "¿Cuál de estos periódicos se publica a nivel nacional?",
+   "options": [
+    "El Diario Vasco.",
+    "El País.",
+    "La Voz de Galicia."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5054",
+   "tarea": 5,
+   "q": "¿Dónde se pueden enviar cartas y paquetes?",
+   "options": [
+    "En las librerías y papelerías.",
+    "En los mercados municipales.",
+    "En las oficinas de correos."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5055",
+   "tarea": 5,
+   "q": "¿Cuándo se puede llamar al número de teléfono para atención a víctimas de violencia de género?",
+   "options": [
+    "Las 24 horas del día.",
+    "En horario de mañana.",
+    "De lunes a viernes."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5056",
+   "tarea": 5,
+   "q": "La organización que trabaja para conseguir la integración de las personas con discapacidad visual es…",
+   "options": [
+    "la ONCE.",
+    "Unicef.",
+    "Cáritas."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5057",
+   "tarea": 5,
+   "q": "El Camino de Santiago es…",
+   "options": [
+    "Patrimonio de la Humanidad.",
+    "una vía de ferrocarril.",
+    "una ruta para excursionistas."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5058",
+   "tarea": 5,
+   "q": "¿Cuál es el canal de televisión estatal que transmite noticias de actualidad nacional e internacional continuamente?",
+   "options": [
+    "Teledeporte.",
+    "La 1.",
+    "Canal 24 horas."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5059",
+   "tarea": 5,
+   "q": "El teléfono gratuito para las víctimas de violencia de género es el…",
+   "options": [
+    "091.",
+    "112.",
+    "016."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5060",
+   "tarea": 5,
+   "q": "En España, la red de trenes puede ser de larga distancia, de media distancia y…",
+   "options": [
+    "de cercanías.",
+    "rural.",
+    "transnacional."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5061",
+   "tarea": 5,
+   "q": "¿Qué está prohibido en la puerta de un colegio?",
+   "options": [
+    "Fumar un cigarrillo.",
+    "Conducir un coche.",
+    "Vender refrescos."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5062",
+   "tarea": 5,
+   "q": "¿Qué título se obtiene al finalizar un ciclo de grado medio de formación profesional?",
+   "options": [
+    "Bachiller.",
+    "Técnico.",
+    "Graduado en ESO."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5063",
+   "tarea": 5,
+   "q": "¿Qué título se obtiene tras realizar una tesis doctoral en España?",
+   "options": [
+    "Máster.",
+    "Graduado.",
+    "Doctor."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5064",
+   "tarea": 5,
+   "q": "¿Dónde se compran las medicinas con receta?",
+   "options": [
+    "En el hospital",
+    "En el centro de salud.",
+    "En la farmacia."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5065",
+   "tarea": 5,
+   "q": "¿Cuál de estas tres recomendaciones podemos encontrar en un parque?",
+   "options": [
+    "No pisar el césped.",
+    "Se recomienda pagar el billete con el dinero justo.",
+    "Respetar las normas sobre equipaje."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5066",
+   "tarea": 5,
+   "q": "¿Cuál de las siguientes cosas es obligatoria para el propietario de un coche en España?",
+   "options": [
+    "El garaje",
+    "El seguro.",
+    "La alarma."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5067",
+   "tarea": 5,
+   "q": "El aeropuerto Adolfo Suárez está en…",
+   "options": [
+    "Barcelona.",
+    "Madrid",
+    "Bilbao."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5068",
+   "tarea": 5,
+   "q": "En un coche es obligatorio el uso del cinturón de seguridad...",
+   "options": [
+    "solo en el asiento del conductor.",
+    "en los asientos delanteros.",
+    "en todos los asientos."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "5069",
+   "tarea": 5,
+   "q": "¿Cuál es el límite de velocidad en autopista?",
+   "options": [
+    "90 km/h.",
+    "120 km/h.",
+    "150 km/h."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5070",
+   "tarea": 5,
+   "q": "Ceder el asiento a las personas con movilidad reducida es una norma que encontramos indicada en…",
+   "options": [
+    "el transporte público.",
+    "las bibliotecas.",
+    "los museos."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5071",
+   "tarea": 5,
+   "q": "¿Cuál es el medio de transporte público que tiene una luz verde encendida si está libre?",
+   "options": [
+    "El autobús.",
+    "El taxi.",
+    "El tranvía."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5072",
+   "tarea": 5,
+   "q": "¿Qué debes hacer si tienes un perro?",
+   "options": [
+    "Pasearlo sin correa.",
+    "Ponerle un microchip y vacunarlo",
+    "No recoger sus excrementos."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5073",
+   "tarea": 5,
+   "q": "Los españoles necesitan el pasaporte para viajar a…",
+   "options": [
+    "Italia.",
+    "China.",
+    "Alemania."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5074",
+   "tarea": 5,
+   "q": "¿Cuál es la edad mínima para trabajar en España?",
+   "options": [
+    "16 años.",
+    "18 años.",
+    "21 años."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5075",
+   "tarea": 5,
+   "q": "¿Cuál es el sector de mayor peso en la economía española?",
+   "options": [
+    "Agricultura.",
+    "Servicios.",
+    "Construcción."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5076",
+   "tarea": 5,
+   "q": "España es innovadora en el sector de…",
+   "options": [
+    "la ingeniería aeroespacial.",
+    "las energías renovables.",
+    "la energía nuclear."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5077",
+   "tarea": 5,
+   "q": "¿Cómo se llama la ley laboral más importante de España?",
+   "options": [
+    "La Constitución.",
+    "El Estatuto de los Trabajadores.",
+    "El Servicio Público de Empleo Estatal."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5078",
+   "tarea": 5,
+   "q": "¿Cuál de estos establecimientos está abierto 24 horas si es necesario?",
+   "options": [
+    "Farmacia.",
+    "Pescadería.",
+    "Librería."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5079",
+   "tarea": 5,
+   "q": "La educación infantil en España…",
+   "options": [
+    "es obligatoria.",
+    "tiene dos ciclos.",
+    "empieza a los 4 años."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5080",
+   "tarea": 5,
+   "q": "¿Cuándo empieza el calendario escolar?",
+   "options": [
+    "En agosto.",
+    "En septiembre.",
+    "En octubre."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5081",
+   "tarea": 5,
+   "q": "Las Escuelas Oficiales de Idiomas…",
+   "options": [
+    "son centros de enseñanza privada.",
+    "son para mayores de 16 años.",
+    "dependen del Instituto Cervantes."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "5082",
+   "tarea": 5,
+   "q": "¿Cuál es el documento que recoge los años de cotización a la Seguridad Social?",
+   "options": [
+    "Informe de vida laboral.",
+    "Recibo de finiquito.",
+    "Certificado de profesionalidad."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5083",
+   "tarea": 5,
+   "q": "Los convenios colectivos de una empresa son los que se firman con los representantes de los trabajadores sobre…",
+   "options": [
+    "las condiciones laborales.",
+    "el futuro de la empresa.",
+    "la relación con los clientes."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "5084",
+   "tarea": 5,
+   "q": "¿En cuál de estos sectores destaca España?",
+   "options": [
+    "En el turismo.",
+    "En la industria automovilística.",
+    "En tecnología digital."
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# Material del Instituto Cervantes: se descarga con la URL de content/fuente/FUENTE.txt; no se redistribuye.
+content/fuente/*.pdf
+content/fuente/*.txt
+!content/fuente/FUENTE.txt
+content/scripts/__pycache__/
+.claude/
+.mcp.json
